@@ -1,0 +1,5 @@
+streamlit>=1.30
+# Só para o script scripts/gerar_base.py (opcional; o sistema roda sem ele):
+# openpyxl>=3.1
+# Só para rodar os testes (opcional):
+# pytest>=7
