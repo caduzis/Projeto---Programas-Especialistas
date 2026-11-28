@@ -1,0 +1,288 @@
+{
+ "pecas": {
+  "fonte": {
+   "nome": "Fonte de alimentação compatível",
+   "preco": 289,
+   "estoque": true
+  },
+  "ram": {
+   "nome": "Pente de memória RAM",
+   "preco": 249,
+   "estoque": true
+  },
+  "cooler_ou_pasta": {
+   "nome": "Cooler ou pasta térmica",
+   "preco": 89,
+   "estoque": true
+  },
+  "ssd": {
+   "nome": "SSD novo",
+   "preco": 329,
+   "estoque": true
+  },
+  "licenca_so": {
+   "nome": "Licença do sistema operativo",
+   "preco": 349,
+   "estoque": true
+  },
+  "placa_video": {
+   "nome": "Placa de vídeo compatível",
+   "preco": 1599,
+   "estoque": true
+  },
+  "antivirus": {
+   "nome": "Antivírus (licença anual)",
+   "preco": 129,
+   "estoque": true
+  },
+  "hub_usb": {
+   "nome": "Hub USB ou placa de expansão USB",
+   "preco": 79,
+   "estoque": true
+  },
+  "processador": {
+   "nome": "Processador compatível",
+   "preco": 899,
+   "estoque": true
+  },
+  "teclado": {
+   "nome": "Teclado compatível",
+   "preco": 129,
+   "estoque": true
+  },
+  "placa_mae": {
+   "nome": "Placa-mãe compatível",
+   "preco": 699,
+   "estoque": true
+  },
+  "bateria_notebook": {
+   "nome": "Bateria de notebook compatível",
+   "preco": 329,
+   "estoque": true
+  },
+  "carregador": {
+   "nome": "Carregador de notebook compatível",
+   "preco": 189,
+   "estoque": true
+  },
+  "tela_notebook": {
+   "nome": "Tela (display) de notebook compatível",
+   "preco": 549,
+   "estoque": true
+  },
+  "cabo_video": {
+   "nome": "Cabo de vídeo (HDMI/DisplayPort)",
+   "preco": 59,
+   "estoque": true
+  },
+  "placa_rede": {
+   "nome": "Adaptador Wi-Fi ou placa de rede",
+   "preco": 99,
+   "estoque": true
+  },
+  "mouse_touchpad": {
+   "nome": "Mouse ou touchpad compatível",
+   "preco": 89,
+   "estoque": true
+  },
+  "caixas_som": {
+   "nome": "Caixas de som ou placa de som",
+   "preco": 129,
+   "estoque": true
+  },
+  "bateria_cmos": {
+   "nome": "Bateria CMOS (CR2032)",
+   "preco": 19,
+   "estoque": true
+  },
+  "armazenamento_extra": {
+   "nome": "Armazenamento extra (HD externo ou SSD)",
+   "preco": 399,
+   "estoque": true
+  },
+  "nenhum": {
+   "nome": "Sem produto (só serviço)",
+   "preco": 0,
+   "estoque": true
+  }
+ },
+ "maquinas": [
+  {
+   "id": "NB01",
+   "nome": "Notebook Essencial 15\"",
+   "tipo": "notebook",
+   "perfis": [
+    "basico",
+    "estudo"
+   ],
+   "preco": 2399,
+   "especificacoes": "Processador de entrada, 8 GB de RAM, SSD 256 GB, tela 15,6\"",
+   "estoque": true
+  },
+  {
+   "id": "NB02",
+   "nome": "Notebook Estudante 14\"",
+   "tipo": "notebook",
+   "perfis": [
+    "estudo",
+    "trabalho"
+   ],
+   "preco": 3199,
+   "especificacoes": "Processador intermediário, 8 GB de RAM, SSD 512 GB, tela 14\"",
+   "estoque": true
+  },
+  {
+   "id": "NB03",
+   "nome": "Notebook Trabalho 15\"",
+   "tipo": "notebook",
+   "perfis": [
+    "trabalho"
+   ],
+   "preco": 3899,
+   "especificacoes": "Processador intermediário, 16 GB de RAM, SSD 512 GB, tela 15,6\"",
+   "estoque": true
+  },
+  {
+   "id": "NB04",
+   "nome": "Notebook Profissional 14\"",
+   "tipo": "notebook",
+   "perfis": [
+    "trabalho_pro"
+   ],
+   "preco": 5799,
+   "especificacoes": "Processador avançado, 16 GB de RAM, SSD 1 TB, tela 14\", leve",
+   "estoque": true
+  },
+  {
+   "id": "NB05",
+   "nome": "Notebook Gamer Entrada 15\"",
+   "tipo": "notebook",
+   "perfis": [
+    "jogos_entrada"
+   ],
+   "preco": 4499,
+   "especificacoes": "Processador de 6 núcleos, 16 GB de RAM, SSD 512 GB, placa de vídeo dedicada de entrada",
+   "estoque": true
+  },
+  {
+   "id": "NB06",
+   "nome": "Notebook Gamer Avançado 16\"",
+   "tipo": "notebook",
+   "perfis": [
+    "jogos_avancado"
+   ],
+   "preco": 8499,
+   "especificacoes": "Processador avançado, 32 GB de RAM, SSD 1 TB, placa de vídeo dedicada avançada, tela 165 Hz",
+   "estoque": true
+  },
+  {
+   "id": "DT01",
+   "nome": "Desktop Escritório",
+   "tipo": "desktop",
+   "perfis": [
+    "basico",
+    "estudo"
+   ],
+   "preco": 2099,
+   "especificacoes": "Processador de entrada, 8 GB de RAM, SSD 256 GB, sem monitor",
+   "estoque": true
+  },
+  {
+   "id": "DT02",
+   "nome": "Desktop Trabalho",
+   "tipo": "desktop",
+   "perfis": [
+    "trabalho",
+    "estudo"
+   ],
+   "preco": 3299,
+   "especificacoes": "Processador intermediário, 16 GB de RAM, SSD 512 GB, sem monitor",
+   "estoque": true
+  },
+  {
+   "id": "DT03",
+   "nome": "Desktop Profissional",
+   "tipo": "desktop",
+   "perfis": [
+    "trabalho_pro"
+   ],
+   "preco": 5499,
+   "especificacoes": "Processador avançado, 32 GB de RAM, SSD 1 TB, sem monitor",
+   "estoque": true
+  },
+  {
+   "id": "DT04",
+   "nome": "Desktop Gamer Entrada",
+   "tipo": "desktop",
+   "perfis": [
+    "jogos_entrada"
+   ],
+   "preco": 4299,
+   "especificacoes": "Processador de 6 núcleos, 16 GB de RAM, SSD 512 GB, placa de vídeo dedicada de entrada",
+   "estoque": true
+  },
+  {
+   "id": "DT05",
+   "nome": "Desktop Gamer Avançado",
+   "tipo": "desktop",
+   "perfis": [
+    "jogos_avancado"
+   ],
+   "preco": 8999,
+   "especificacoes": "Processador avançado, 32 GB de RAM, SSD 1 TB, placa de vídeo dedicada avançada",
+   "estoque": true
+  }
+ ],
+ "servicos": {
+  "troca_peca": {
+   "nome": "troca de peça",
+   "mao_de_obra": 80,
+   "prazo": "mesmo dia"
+  },
+  "teste_troca_peca": {
+   "nome": "teste e troca de peça",
+   "mao_de_obra": 120,
+   "prazo": "1 a 2 dias"
+  },
+  "limpeza_pasta_termica": {
+   "nome": "limpeza e pasta térmica",
+   "mao_de_obra": 100,
+   "prazo": "mesmo dia"
+  },
+  "backup_troca_disco": {
+   "nome": "backup e troca do disco/SSD",
+   "mao_de_obra": 180,
+   "prazo": "1 a 2 dias"
+  },
+  "reinstalacao_sistema": {
+   "nome": "reinstalação ou restauração do sistema",
+   "mao_de_obra": 150,
+   "prazo": "1 dia"
+  },
+  "remocao_malware": {
+   "nome": "remoção de malware e limpeza do sistema",
+   "mao_de_obra": 130,
+   "prazo": "1 dia"
+  },
+  "reparo_porta_usb": {
+   "nome": "reparo ou troca da porta USB",
+   "mao_de_obra": 160,
+   "prazo": "2 dias"
+  },
+  "atualizacao_driver": {
+   "nome": "reinstalação ou atualização de drivers",
+   "mao_de_obra": 90,
+   "prazo": "mesmo dia"
+  },
+  "reparo_troca_placa_mae": {
+   "nome": "diagnóstico e reparo ou troca da placa-mãe",
+   "mao_de_obra": 250,
+   "prazo": "3 a 5 dias"
+  },
+  "limpeza_otimizacao_sistema": {
+   "nome": "limpeza e otimização do sistema",
+   "mao_de_obra": 110,
+   "prazo": "mesmo dia"
+  }
+ }
+}

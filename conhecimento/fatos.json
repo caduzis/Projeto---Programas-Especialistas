@@ -1,0 +1,1515 @@
+{
+ "fracao_suspeita": 0.5,
+ "areas": {
+  "energia": {
+   "rotulo": "Não liga direito, bipes, cheiro de queimado ou placa",
+   "fatos": [
+    "luz_placa_apagada",
+    "ventoinhas_paradas",
+    "cheiro_queimado",
+    "bipes_repetidos",
+    "luz_placa_acesa_sem_ligar",
+    "capacitores_inchados",
+    "varios_componentes_falhando",
+    "usb_curto",
+    "pino_torto_ou_troca_recente",
+    "aviso_cmos",
+    "data_hora_resetando",
+    "pede_f1_ao_ligar"
+   ]
+  },
+  "imagem": {
+   "rotulo": "Imagem, tela ou vídeo",
+   "fatos": [
+    "outro_monitor_funciona",
+    "monitor_sem_sinal",
+    "cabo_video_danificado",
+    "imagem_some_ao_mexer_cabo",
+    "imagem_artefatos",
+    "tela_rachada",
+    "linhas_fixas_tela",
+    "tela_muito_escura",
+    "trava_em_graficos",
+    "resolucao_errada"
+   ]
+  },
+  "desempenho": {
+   "rotulo": "Desliga, trava, esquenta ou fica lento",
+   "fatos": [
+    "desliga_sozinho",
+    "ventoinha_barulhenta",
+    "chassi_quente",
+    "funciona_normal",
+    "pc_lento",
+    "uso_alto_parado",
+    "trava_totalmente",
+    "disco_quase_cheio",
+    "aviso_pouco_espaco",
+    "muitos_programas_inicializacao",
+    "lento_so_ao_ligar",
+    "tela_azul"
+   ]
+  },
+  "disco_virus": {
+   "rotulo": "Sistema, disco, arquivos ou vírus",
+   "fatos": [
+    "barulho_disco",
+    "disco_nao_detectado",
+    "arquivos_corrompidos",
+    "erro_boot",
+    "problema_apos_atualizacao",
+    "popups_anuncios",
+    "antivirus_desativado",
+    "programas_desconhecidos",
+    "arquivos_bloqueados_resgate",
+    "tela_azul"
+   ]
+  },
+  "usb_teclado_mouse": {
+   "rotulo": "USB, teclado ou mouse",
+   "fatos": [
+    "usb_nao_reconhece",
+    "usb_outra_porta_funciona",
+    "usb_conector_danificado",
+    "teclas_nao_respondem",
+    "teclado_liquido",
+    "teclado_externo_funciona",
+    "cursor_nao_move",
+    "cliques_falham",
+    "mouse_falha_em_outro_pc",
+    "alerta_gerenciador_dispositivos",
+    "perifericos_sem_funcionar"
+   ]
+  },
+  "rede_som": {
+   "rotulo": "Internet, Wi-Fi ou som",
+   "fatos": [
+    "sem_internet",
+    "wifi_nao_lista_redes",
+    "rede_cabo_sem_link",
+    "outros_aparelhos_conectam",
+    "sem_som",
+    "som_estourado",
+    "fone_funciona_caixa_nao",
+    "audio_dispositivo_nao_encontrado",
+    "perifericos_sem_funcionar",
+    "alerta_gerenciador_dispositivos"
+   ]
+  },
+  "notebook_energia": {
+   "rotulo": "Notebook: bateria ou carregador",
+   "fatos": [
+    "bateria_descarrega_rapido",
+    "desliga_ao_tirar_carregador",
+    "bateria_inchada",
+    "notebook_nao_carrega",
+    "carregador_aquece_ou_cheiro",
+    "carga_intermitente",
+    "luz_carregador_apagada",
+    "conector_carga_danificado"
+   ]
+  }
+ },
+ "fatos": {
+  "pc_liga": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O computador dá sinal de energia ao apertar o botão?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "PC liga normalmente",
+    "nao": "PC não liga"
+   }
+  },
+  "video_aparece": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Há imagem no monitor ou a tela fica preta/sem sinal?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "condicao_ou": [
+    {
+     "fato": "pc_liga",
+     "valor": "sim"
+    }
+   ],
+   "rotulos": {
+    "sim": "aparece imagem no monitor",
+    "nao": "liga mas sem imagem"
+   }
+  },
+  "luz_placa_apagada": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "A luz de energia da placa-mãe ou da fonte está apagada com o cabo ligado na tomada? (Se não souber, responda 'não sei'.)",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "condicao_ou": [
+    {
+     "fato": "pc_liga",
+     "valor": "nao"
+    }
+   ],
+   "rotulos": {
+    "sim": "luz da placa apagada"
+   }
+  },
+  "ventoinhas_paradas": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Ao apertar o botão de ligar, as ventoinhas (coolers) ficam paradas?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "ventoinhas paradas"
+   }
+  },
+  "cheiro_queimado": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Sente cheiro de queimado vindo do computador?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "cheiro de queimado"
+   }
+  },
+  "bipes_repetidos": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O computador emite bipes repetidos ao ligar?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "bipes repetidos"
+   }
+  },
+  "desliga_sozinho": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O computador desliga ou reinicia sozinho durante o uso?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "desliga sozinho sob uso"
+   }
+  },
+  "ventoinha_barulhenta": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "As ventoinhas ficam muito barulhentas ou aceleradas?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "ventoinha muito barulhenta"
+   }
+  },
+  "chassi_quente": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O gabinete ou o notebook fica muito quente ao toque?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "chassi quente"
+   }
+  },
+  "funciona_normal": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O computador funciona normalmente, sem travar, desligar ou esquentar demais?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "computador funciona normalmente"
+   }
+  },
+  "pc_lento": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O computador está muito lento para iniciar ou abrir programas?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "computador lento"
+   }
+  },
+  "barulho_disco": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O disco faz barulhos estranhos (cliques, estalos ou zumbido)?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "barulho estranho no disco"
+   }
+  },
+  "arquivos_corrompidos": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Arquivos somem, não abrem ou aparecem corrompidos?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "arquivos corrompidos ou sumindo"
+   }
+  },
+  "disco_nao_detectado": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O computador não reconhece o disco (mensagem como 'no boot device' ou 'disco não encontrado')?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "disco não reconhecido"
+   }
+  },
+  "erro_boot": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Aparece erro ao iniciar o sistema (sistema não encontrado, reparo automático ou falha ao inicializar)?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "erro ao iniciar o sistema"
+   }
+  },
+  "tela_azul": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Aparece tela azul de erro?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "tela azul"
+   }
+  },
+  "problema_apos_atualizacao": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Os problemas começaram depois de uma atualização do sistema ou da instalação de um programa?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "problema após atualização ou instalação"
+   }
+  },
+  "imagem_artefatos": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Aparecem listras, quadrados coloridos ou distorções na imagem?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "listras ou distorções na imagem"
+   }
+  },
+  "trava_em_graficos": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "A tela congela ou o computador reinicia ao jogar ou usar programas gráficos?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "trava ao usar gráficos ou jogos"
+   }
+  },
+  "popups_anuncios": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Aparecem anúncios ou pop-ups sozinhos, ou o navegador abre páginas que você não pediu?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "anúncios e pop-ups sozinhos"
+   }
+  },
+  "antivirus_desativado": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O antivírus foi desativado sozinho ou deixou de abrir?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "antivírus desativado"
+   }
+  },
+  "programas_desconhecidos": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Há programas ou extensões instalados que você não reconhece?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "programas desconhecidos instalados"
+   }
+  },
+  "arquivos_bloqueados_resgate": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Arquivos foram bloqueados com pedido de pagamento (resgate)?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "arquivos bloqueados com pedido de resgate"
+   }
+  },
+  "uso_alto_parado": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O computador fica lento ou com ventoinhas aceleradas mesmo sem usar nenhum programa?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "lentidão mesmo sem uso"
+   }
+  },
+  "usb_nao_reconhece": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Algum dispositivo (pendrive, mouse, teclado) não é reconhecido em uma porta USB?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "dispositivo não reconhecido na porta USB"
+   }
+  },
+  "usb_outra_porta_funciona": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O mesmo dispositivo funciona normalmente em outra porta USB?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "condicao_ou": [
+    {
+     "fato": "usb_nao_reconhece",
+     "valor": "sim"
+    }
+   ],
+   "rotulos": {
+    "sim": "funciona em outra porta USB"
+   }
+  },
+  "usb_curto": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Ao conectar algo na porta USB, o computador desliga ou reinicia, a porta esquenta ou há cheiro de queimado?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "porta USB esquenta ou desliga o PC"
+   }
+  },
+  "usb_conector_danificado": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O conector da porta USB está solto, torto ou visivelmente danificado?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "conector USB solto ou danificado"
+   }
+  },
+  "trava_totalmente": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O computador congela por completo, sem responder ao mouse nem ao teclado?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "computador congela por completo"
+   }
+  },
+  "pino_torto_ou_troca_recente": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Houve queda, pino torto ou troca recente do processador ou do cooler?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "queda ou troca recente do processador"
+   }
+  },
+  "alerta_gerenciador_dispositivos": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O Gerenciador de Dispositivos mostra algum item com triângulo amarelo de alerta?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "alerta no Gerenciador de Dispositivos"
+   }
+  },
+  "perifericos_sem_funcionar": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Som, Wi-Fi, Bluetooth ou touchpad deixaram de funcionar de repente?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "som, Wi-Fi ou Bluetooth pararam"
+   }
+  },
+  "resolucao_errada": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "A tela está com resolução baixa ou cores estranhas, sem opções de ajuste?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "resolução ou cores erradas na tela"
+   }
+  },
+  "teclas_nao_respondem": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Algumas teclas não respondem ou repetem letras?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "teclas não respondem ou repetem"
+   }
+  },
+  "teclado_liquido": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Algum líquido caiu no teclado ou no notebook?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "líquido derramado no teclado"
+   }
+  },
+  "teclado_externo_funciona": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Um teclado externo funciona normalmente?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "condicao_ou": [
+    {
+     "fato": "teclas_nao_respondem",
+     "valor": "sim"
+    }
+   ],
+   "rotulos": {
+    "sim": "teclado externo funciona"
+   }
+  },
+  "luz_placa_acesa_sem_ligar": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "A luz da placa-mãe ou da fonte acende, mas o computador não liga?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "condicao_ou": [
+    {
+     "fato": "pc_liga",
+     "valor": "nao"
+    }
+   ],
+   "rotulos": {
+    "sim": "luz da placa acesa mas não liga"
+   }
+  },
+  "varios_componentes_falhando": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Vários componentes falham ao mesmo tempo (USB, vídeo, rede, som) sem causa clara?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "vários componentes falhando ao mesmo tempo"
+   }
+  },
+  "capacitores_inchados": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Há capacitores inchados, estufados ou vazando na placa-mãe?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "capacitores inchados ou vazando na placa"
+   }
+  },
+  "bateria_descarrega_rapido": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "A bateria descarrega muito rápido, em poucos minutos?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "condicao_ou": [
+    {
+     "fato": "e_notebook",
+     "valor": "sim"
+    }
+   ],
+   "rotulos": {
+    "sim": "bateria descarrega muito rápido"
+   }
+  },
+  "desliga_ao_tirar_carregador": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O notebook desliga assim que o carregador é retirado?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "condicao_ou": [
+    {
+     "fato": "e_notebook",
+     "valor": "sim"
+    }
+   ],
+   "rotulos": {
+    "sim": "desliga ao tirar o carregador"
+   }
+  },
+  "bateria_inchada": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "A bateria está inchada ou a base do notebook está estufada?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "condicao_ou": [
+    {
+     "fato": "e_notebook",
+     "valor": "sim"
+    }
+   ],
+   "rotulos": {
+    "sim": "bateria inchada"
+   }
+  },
+  "notebook_nao_carrega": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O notebook não carrega, com o carregador ligado?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "condicao_ou": [
+    {
+     "fato": "e_notebook",
+     "valor": "sim"
+    }
+   ],
+   "rotulos": {
+    "sim": "notebook não carrega"
+   }
+  },
+  "carregador_aquece_ou_cheiro": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O carregador esquenta demais ou há cheiro de queimado nele?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "condicao_ou": [
+    {
+     "fato": "e_notebook",
+     "valor": "sim"
+    }
+   ],
+   "rotulos": {
+    "sim": "carregador esquenta ou cheira a queimado"
+   }
+  },
+  "carga_intermitente": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "A carga só funciona quando você mexe no cabo ou no conector?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "condicao_ou": [
+    {
+     "fato": "e_notebook",
+     "valor": "sim"
+    }
+   ],
+   "rotulos": {
+    "sim": "carrega só mexendo no cabo"
+   }
+  },
+  "luz_carregador_apagada": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "A luz do carregador está apagada com ele na tomada?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "condicao_ou": [
+    {
+     "fato": "e_notebook",
+     "valor": "sim"
+    }
+   ],
+   "rotulos": {
+    "sim": "luz do carregador apagada"
+   }
+  },
+  "conector_carga_danificado": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O conector de carga do notebook está solto, torto ou danificado?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "condicao_ou": [
+    {
+     "fato": "e_notebook",
+     "valor": "sim"
+    }
+   ],
+   "rotulos": {
+    "sim": "conector de carga solto ou danificado"
+   }
+  },
+  "tela_rachada": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "A tela está rachada, manchada ou com pontos sem imagem?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "tela rachada ou manchada"
+   }
+  },
+  "linhas_fixas_tela": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Há linhas coloridas fixas na tela, que não mudam com a imagem?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "linhas fixas na tela"
+   }
+  },
+  "tela_muito_escura": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "A tela está muito escura mesmo com o brilho no máximo?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "tela muito escura mesmo com brilho máximo"
+   }
+  },
+  "outro_monitor_funciona": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "A imagem aparece normalmente em outro monitor ou TV?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "condicao_ou": [
+    {
+     "fato": "video_aparece",
+     "valor": "nao"
+    }
+   ],
+   "rotulos": {
+    "sim": "imagem aparece em outro monitor"
+   }
+  },
+  "monitor_sem_sinal": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O monitor mostra a mensagem 'sem sinal' ou 'cabo não conectado'?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "monitor indica 'sem sinal'"
+   }
+  },
+  "cabo_video_danificado": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O cabo de vídeo está dobrado, descascado ou com o conector danificado?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "cabo de vídeo dobrado ou danificado"
+   }
+  },
+  "imagem_some_ao_mexer_cabo": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "A imagem some ou volta ao mexer no cabo de vídeo?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "imagem some ao mexer no cabo"
+   }
+  },
+  "sem_internet": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O computador está sem internet?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "sem internet"
+   }
+  },
+  "wifi_nao_lista_redes": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O Wi-Fi não aparece ou não lista nenhuma rede disponível?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "Wi-Fi não lista redes"
+   }
+  },
+  "rede_cabo_sem_link": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Com cabo de rede, o computador não indica conexão?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "cabo de rede sem conexão"
+   }
+  },
+  "outros_aparelhos_conectam": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Outros aparelhos (celular, outro PC) conectam normalmente na mesma rede?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "condicao_ou": [
+    {
+     "fato": "sem_internet",
+     "valor": "sim"
+    }
+   ],
+   "rotulos": {
+    "sim": "outros aparelhos conectam na mesma rede"
+   }
+  },
+  "cursor_nao_move": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O cursor do mouse ou touchpad não se move ou se move sozinho?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "cursor não se move"
+   }
+  },
+  "cliques_falham": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Os cliques do mouse ou touchpad falham ou disparam sozinhos?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "cliques falham"
+   }
+  },
+  "mouse_falha_em_outro_pc": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O mouse também apresenta o problema em outro computador?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "condicao_ou": [
+    {
+     "fato": "cursor_nao_move",
+     "valor": "sim"
+    },
+    {
+     "fato": "cliques_falham",
+     "valor": "sim"
+    }
+   ],
+   "rotulos": {
+    "sim": "falha também em outro computador"
+   }
+  },
+  "sem_som": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O computador está sem nenhum som?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "sem som"
+   }
+  },
+  "som_estourado": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O som sai estourado, chiando ou com ruído?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "som estourado ou chiando"
+   }
+  },
+  "fone_funciona_caixa_nao": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O som funciona no fone de ouvido, mas não nas caixas ou alto-falantes?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "fone funciona mas a caixa não"
+   }
+  },
+  "audio_dispositivo_nao_encontrado": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O sistema mostra 'nenhum dispositivo de áudio encontrado'?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "dispositivo de áudio não encontrado"
+   }
+  },
+  "data_hora_resetando": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "A data e a hora voltam sozinhas para um valor antigo ao ligar o computador?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "data e hora voltam sozinhas"
+   }
+  },
+  "aviso_cmos": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Aparece aviso de erro de CMOS, checksum ou configuração da BIOS ao ligar?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "aviso de erro de CMOS/BIOS"
+   }
+  },
+  "pede_f1_ao_ligar": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O computador pede para apertar F1 ou Del para continuar ao ligar?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "pede F1 ao ligar"
+   }
+  },
+  "disco_quase_cheio": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O disco (C:) está quase cheio?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "disco quase cheio"
+   }
+  },
+  "aviso_pouco_espaco": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O sistema mostra aviso de pouco espaço em disco?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "aviso de pouco espaço"
+   }
+  },
+  "muitos_programas_inicializacao": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Muitos programas abrem sozinhos quando o computador liga?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "muitos programas iniciando com o sistema"
+   }
+  },
+  "lento_so_ao_ligar": {
+   "categoria": "Entrada (Sintoma)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O computador fica lento só nos primeiros minutos depois de ligar, e melhora depois?",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "lento só nos primeiros minutos"
+   }
+  },
+  "objetivo_atendimento": {
+   "categoria": "Entrada (Perfil)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O cliente quer resolver um problema no equipamento ou comprar um produto? (define o ramo: triagem ou recomendação)",
+   "valores": [
+    "problema",
+    "compra"
+   ]
+  },
+  "uso_pretendido": {
+   "categoria": "Entrada (Perfil)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Para que o cliente pretende usar o equipamento? (só no ramo de compra)",
+   "valores": [
+    "jogos",
+    "trabalho",
+    "estudo",
+    "uso_basico"
+   ],
+   "condicao_ou": [
+    {
+     "fato": "objetivo_atendimento",
+     "valor": "compra"
+    }
+   ]
+  },
+  "orcamento_maximo": {
+   "categoria": "Entrada (Perfil)",
+   "tipo": "Número (decimal)",
+   "pergunta": "Qual o orçamento máximo do cliente, em reais? (só no ramo de compra; validar número positivo)",
+   "valores": "maior que 0 (valor em reais)",
+   "condicao_ou": [
+    {
+     "fato": "objetivo_atendimento",
+     "valor": "compra"
+    }
+   ]
+  },
+  "e_notebook": {
+   "categoria": "Entrada (Perfil)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O equipamento é um notebook? (define se as perguntas de bateria, carregador e tela fazem sentido)",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "rotulos": {
+    "sim": "é notebook",
+    "nao": "não é notebook"
+   }
+  },
+  "prefere_notebook": {
+   "categoria": "Entrada (Perfil)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "O cliente prefere notebook (sim) ou computador de mesa (nao)? (só no ramo de compra)",
+   "valores": [
+    "sim",
+    "nao",
+    "nao_sei"
+   ],
+   "condicao_ou": [
+    {
+     "fato": "objetivo_atendimento",
+     "valor": "compra"
+    }
+   ]
+  },
+  "area_problema": {
+   "categoria": "Entrada (Perfil)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Em qual área está o problema principal?",
+   "valores": [
+    "energia",
+    "imagem",
+    "desempenho",
+    "disco_virus",
+    "usb_teclado_mouse",
+    "rede_som",
+    "notebook_energia",
+    "nao_sei"
+   ]
+  },
+  "causa_fonte": {
+   "categoria": "Dedução (Causa)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Estado da causa 'Fonte defeituosa', calculado pela soma dos pesos (abas Pesos dos Sintomas e Limiares e Urgência): confirmada = pontuação ≥ limiar; suspeita = ≥ 50% do limiar; fraca = abaixo disso.",
+   "valores": [
+    "fraca",
+    "suspeita",
+    "confirmada"
+   ]
+  },
+  "causa_ram": {
+   "categoria": "Dedução (Causa)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Estado da causa 'Memória RAM', calculado pela soma dos pesos (abas Pesos dos Sintomas e Limiares e Urgência): confirmada = pontuação ≥ limiar; suspeita = ≥ 50% do limiar; fraca = abaixo disso.",
+   "valores": [
+    "fraca",
+    "suspeita",
+    "confirmada"
+   ]
+  },
+  "causa_superaquecimento": {
+   "categoria": "Dedução (Causa)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Estado da causa 'Superaquecimento', calculado pela soma dos pesos (abas Pesos dos Sintomas e Limiares e Urgência): confirmada = pontuação ≥ limiar; suspeita = ≥ 50% do limiar; fraca = abaixo disso.",
+   "valores": [
+    "fraca",
+    "suspeita",
+    "confirmada"
+   ]
+  },
+  "causa_disco_ssd": {
+   "categoria": "Dedução (Causa)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Estado da causa 'Disco/ SSD com defeito', calculado pela soma dos pesos (abas Pesos dos Sintomas e Limiares e Urgência): confirmada = pontuação ≥ limiar; suspeita = ≥ 50% do limiar; fraca = abaixo disso.",
+   "valores": [
+    "fraca",
+    "suspeita",
+    "confirmada"
+   ]
+  },
+  "causa_sistema_operativo": {
+   "categoria": "Dedução (Causa)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Estado da causa 'Sistema operativo corrompido', calculado pela soma dos pesos (abas Pesos dos Sintomas e Limiares e Urgência): confirmada = pontuação ≥ limiar; suspeita = ≥ 50% do limiar; fraca = abaixo disso.",
+   "valores": [
+    "fraca",
+    "suspeita",
+    "confirmada"
+   ]
+  },
+  "causa_gpu": {
+   "categoria": "Dedução (Causa)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Estado da causa 'Placa gráfica (GPU) danificada', calculado pela soma dos pesos (abas Pesos dos Sintomas e Limiares e Urgência): confirmada = pontuação ≥ limiar; suspeita = ≥ 50% do limiar; fraca = abaixo disso.",
+   "valores": [
+    "fraca",
+    "suspeita",
+    "confirmada"
+   ]
+  },
+  "causa_malware": {
+   "categoria": "Dedução (Causa)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Estado da causa 'Infeção por malware / vírus', calculado pela soma dos pesos (abas Pesos dos Sintomas e Limiares e Urgência): confirmada = pontuação ≥ limiar; suspeita = ≥ 50% do limiar; fraca = abaixo disso.",
+   "valores": [
+    "fraca",
+    "suspeita",
+    "confirmada"
+   ]
+  },
+  "causa_usb": {
+   "categoria": "Dedução (Causa)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Estado da causa 'Porta USB danificada / em curto', calculado pela soma dos pesos (abas Pesos dos Sintomas e Limiares e Urgência): confirmada = pontuação ≥ limiar; suspeita = ≥ 50% do limiar; fraca = abaixo disso.",
+   "valores": [
+    "fraca",
+    "suspeita",
+    "confirmada"
+   ]
+  },
+  "causa_cpu": {
+   "categoria": "Dedução (Causa)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Estado da causa 'Processador (CPU) em falha', calculado pela soma dos pesos (abas Pesos dos Sintomas e Limiares e Urgência): confirmada = pontuação ≥ limiar; suspeita = ≥ 50% do limiar; fraca = abaixo disso.",
+   "valores": [
+    "fraca",
+    "suspeita",
+    "confirmada"
+   ]
+  },
+  "causa_driver": {
+   "categoria": "Dedução (Causa)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Estado da causa 'Controlador (Driver) corrompido', calculado pela soma dos pesos (abas Pesos dos Sintomas e Limiares e Urgência): confirmada = pontuação ≥ limiar; suspeita = ≥ 50% do limiar; fraca = abaixo disso.",
+   "valores": [
+    "fraca",
+    "suspeita",
+    "confirmada"
+   ]
+  },
+  "causa_teclado": {
+   "categoria": "Dedução (Causa)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Estado da causa 'Teclado com defeito', calculado pela soma dos pesos (abas Pesos dos Sintomas e Limiares e Urgência): confirmada = pontuação ≥ limiar; suspeita = ≥ 50% do limiar; fraca = abaixo disso.",
+   "valores": [
+    "fraca",
+    "suspeita",
+    "confirmada"
+   ]
+  },
+  "causa_placa_mae": {
+   "categoria": "Dedução (Causa)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Estado da causa 'Placa-mãe defeituosa', calculado pela soma dos pesos (abas Pesos dos Sintomas e Limiares e Urgência): confirmada = pontuação ≥ limiar; suspeita = ≥ 50% do limiar; fraca = abaixo disso.",
+   "valores": [
+    "fraca",
+    "suspeita",
+    "confirmada"
+   ]
+  },
+  "causa_bateria_notebook": {
+   "categoria": "Dedução (Causa)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Estado da causa 'Bateria do notebook com defeito', calculado pela soma dos pesos (abas Pesos dos Sintomas e Limiares e Urgência): confirmada = pontuação ≥ limiar; suspeita = ≥ 50% do limiar; fraca = abaixo disso.",
+   "valores": [
+    "fraca",
+    "suspeita",
+    "confirmada"
+   ]
+  },
+  "causa_carregador": {
+   "categoria": "Dedução (Causa)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Estado da causa 'Carregador / conector de carga com defeito', calculado pela soma dos pesos (abas Pesos dos Sintomas e Limiares e Urgência): confirmada = pontuação ≥ limiar; suspeita = ≥ 50% do limiar; fraca = abaixo disso.",
+   "valores": [
+    "fraca",
+    "suspeita",
+    "confirmada"
+   ]
+  },
+  "causa_tela_notebook": {
+   "categoria": "Dedução (Causa)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Estado da causa 'Tela (display) do notebook danificada', calculado pela soma dos pesos (abas Pesos dos Sintomas e Limiares e Urgência): confirmada = pontuação ≥ limiar; suspeita = ≥ 50% do limiar; fraca = abaixo disso.",
+   "valores": [
+    "fraca",
+    "suspeita",
+    "confirmada"
+   ]
+  },
+  "causa_cabo_monitor": {
+   "categoria": "Dedução (Causa)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Estado da causa 'Cabo de vídeo / monitor com defeito', calculado pela soma dos pesos (abas Pesos dos Sintomas e Limiares e Urgência): confirmada = pontuação ≥ limiar; suspeita = ≥ 50% do limiar; fraca = abaixo disso.",
+   "valores": [
+    "fraca",
+    "suspeita",
+    "confirmada"
+   ]
+  },
+  "causa_placa_rede": {
+   "categoria": "Dedução (Causa)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Estado da causa 'Placa de rede / Wi-Fi com defeito', calculado pela soma dos pesos (abas Pesos dos Sintomas e Limiares e Urgência): confirmada = pontuação ≥ limiar; suspeita = ≥ 50% do limiar; fraca = abaixo disso.",
+   "valores": [
+    "fraca",
+    "suspeita",
+    "confirmada"
+   ]
+  },
+  "causa_mouse_touchpad": {
+   "categoria": "Dedução (Causa)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Estado da causa 'Mouse / touchpad com defeito', calculado pela soma dos pesos (abas Pesos dos Sintomas e Limiares e Urgência): confirmada = pontuação ≥ limiar; suspeita = ≥ 50% do limiar; fraca = abaixo disso.",
+   "valores": [
+    "fraca",
+    "suspeita",
+    "confirmada"
+   ]
+  },
+  "causa_placa_som": {
+   "categoria": "Dedução (Causa)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Estado da causa 'Placa de som / alto-falantes com defeito', calculado pela soma dos pesos (abas Pesos dos Sintomas e Limiares e Urgência): confirmada = pontuação ≥ limiar; suspeita = ≥ 50% do limiar; fraca = abaixo disso.",
+   "valores": [
+    "fraca",
+    "suspeita",
+    "confirmada"
+   ]
+  },
+  "causa_bateria_cmos": {
+   "categoria": "Dedução (Causa)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Estado da causa 'Bateria da BIOS (CMOS) descarregada', calculado pela soma dos pesos (abas Pesos dos Sintomas e Limiares e Urgência): confirmada = pontuação ≥ limiar; suspeita = ≥ 50% do limiar; fraca = abaixo disso.",
+   "valores": [
+    "fraca",
+    "suspeita",
+    "confirmada"
+   ]
+  },
+  "causa_disco_cheio": {
+   "categoria": "Dedução (Causa)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Estado da causa 'Disco cheio / excesso de programas', calculado pela soma dos pesos (abas Pesos dos Sintomas e Limiares e Urgência): confirmada = pontuação ≥ limiar; suspeita = ≥ 50% do limiar; fraca = abaixo disso.",
+   "valores": [
+    "fraca",
+    "suspeita",
+    "confirmada"
+   ]
+  },
+  "perfil_maquina": {
+   "categoria": "Dedução (Perfil)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Perfil de máquina deduzido do uso pretendido e do orçamento (aba Regras de Compra); define quais máquinas do catálogo podem ser recomendadas.",
+   "valores": [
+    "basico",
+    "estudo",
+    "trabalho",
+    "trabalho_pro",
+    "jogos_entrada",
+    "jogos_avancado",
+    "orcamento_insuficiente"
+   ]
+  },
+  "servico_indicado": {
+   "categoria": "Dedução (Serviço)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Serviço deduzido da causa confirmada (o texto de cada serviço está na coluna 'Serviço' da aba Fatos).",
+   "valores": [
+    "troca_peca",
+    "teste_troca_peca",
+    "limpeza_pasta_termica",
+    "backup_troca_disco",
+    "reinstalacao_sistema",
+    "remocao_malware",
+    "reparo_porta_usb",
+    "atualizacao_driver",
+    "reparo_troca_placa_mae",
+    "limpeza_otimizacao_sistema"
+   ]
+  },
+  "urgencia": {
+   "categoria": "Dedução (Urgência)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Urgência herdada da causa confirmada de maior prioridade (na aba Fatos, 'média' aparece com acento).",
+   "valores": [
+    "baixa",
+    "media",
+    "alta"
+   ]
+  },
+  "produto_sugerido": {
+   "categoria": "Dedução (Produto)",
+   "tipo": "Texto (Enum)",
+   "pergunta": "Produto do catálogo sugerido para a causa confirmada (coluna 'Produto' da aba Fatos; 'nenhum' = só serviço).",
+   "valores": [
+    "fonte",
+    "ram",
+    "cooler_ou_pasta",
+    "ssd",
+    "licenca_so",
+    "placa_video",
+    "antivirus",
+    "hub_usb",
+    "processador",
+    "nenhum",
+    "teclado",
+    "placa_mae",
+    "bateria_notebook",
+    "carregador",
+    "tela_notebook",
+    "cabo_video",
+    "placa_rede",
+    "mouse_touchpad",
+    "caixas_som",
+    "bateria_cmos",
+    "armazenamento_extra"
+   ]
+  }
+ }
+}
