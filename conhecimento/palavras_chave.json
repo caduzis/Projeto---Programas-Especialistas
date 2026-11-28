@@ -1,0 +1,287 @@
+{
+ "pc_liga": {
+  "nao": [
+   "nao liga",
+   "nao da sinal",
+   "nao acende",
+   "nao da nenhum sinal",
+   "morto",
+   "nao responde ao botao"
+  ]
+ },
+ "video_aparece": {
+  "nao": [
+   "sem imagem",
+   "tela preta",
+   "sem video",
+   "nao da video",
+   "monitor sem sinal"
+  ]
+ },
+ "cheiro_queimado": {
+  "sim": [
+   "cheiro de queimado",
+   "cheiro queimado",
+   "cheirando a queimado",
+   "cheiro de plastico queimado"
+  ]
+ },
+ "bipes_repetidos": {
+  "sim": [
+   "bipe",
+   "bipes",
+   "apito",
+   "beep"
+  ]
+ },
+ "desliga_sozinho": {
+  "sim": [
+   "desliga sozinho",
+   "desligando sozinho",
+   "reinicia sozinho",
+   "reiniciando sozinho"
+  ]
+ },
+ "ventoinha_barulhenta": {
+  "sim": [
+   "ventoinha barulhenta",
+   "cooler barulhento",
+   "barulho de ventoinha",
+   "ventoinha alta",
+   "fan barulhento"
+  ]
+ },
+ "chassi_quente": {
+  "sim": [
+   "muito quente",
+   "esquentando",
+   "esquenta muito",
+   "superaquecendo",
+   "superaquecimento"
+  ]
+ },
+ "pc_lento": {
+  "sim": [
+   "lento",
+   "lentidao",
+   "travando",
+   "demora para abrir",
+   "devagar"
+  ]
+ },
+ "barulho_disco": {
+  "sim": [
+   "barulho no hd",
+   "barulho no disco",
+   "hd fazendo barulho",
+   "clique no hd",
+   "estalo no hd"
+  ]
+ },
+ "disco_nao_detectado": {
+  "sim": [
+   "disco nao reconhecido",
+   "hd nao reconhecido",
+   "no boot device",
+   "disco nao encontrado"
+  ]
+ },
+ "erro_boot": {
+  "sim": [
+   "nao inicia o windows",
+   "nao inicia o sistema",
+   "reparo automatico",
+   "erro ao iniciar",
+   "nao carrega o windows"
+  ]
+ },
+ "tela_azul": {
+  "sim": [
+   "tela azul",
+   "bsod"
+  ]
+ },
+ "imagem_artefatos": {
+  "sim": [
+   "listras",
+   "imagem distorcida",
+   "artefatos",
+   "quadrados na tela",
+   "tela com riscos"
+  ]
+ },
+ "popups_anuncios": {
+  "sim": [
+   "pop-up",
+   "popup",
+   "propaganda sozinha",
+   "anuncios sozinhos"
+  ]
+ },
+ "arquivos_bloqueados_resgate": {
+  "sim": [
+   "resgate",
+   "ransomware",
+   "arquivos bloqueados",
+   "pedindo pagamento"
+  ]
+ },
+ "antivirus_desativado": {
+  "sim": [
+   "antivirus desativado",
+   "antivirus nao abre",
+   "antivirus desligou"
+  ]
+ },
+ "usb_nao_reconhece": {
+  "sim": [
+   "usb nao reconhece",
+   "pendrive nao reconhece",
+   "porta usb nao funciona",
+   "usb nao funciona"
+  ]
+ },
+ "usb_curto": {
+  "sim": [
+   "usb esquenta",
+   "usb queimou",
+   "curto na usb",
+   "usb desliga o pc"
+  ]
+ },
+ "teclas_nao_respondem": {
+  "sim": [
+   "tecla nao funciona",
+   "teclas nao funcionam",
+   "teclado nao funciona",
+   "teclas repetindo",
+   "teclado falhando"
+  ]
+ },
+ "teclado_liquido": {
+  "sim": [
+   "derramei",
+   "cafe no teclado",
+   "agua no teclado",
+   "liquido no teclado",
+   "molhou o teclado",
+   "molhou o notebook"
+  ]
+ },
+ "alerta_gerenciador_dispositivos": {
+  "sim": [
+   "triangulo amarelo",
+   "gerenciador de dispositivos"
+  ]
+ },
+ "bateria_inchada": {
+  "sim": [
+   "bateria inchada",
+   "bateria estufada",
+   "notebook estufado"
+  ]
+ },
+ "bateria_descarrega_rapido": {
+  "sim": [
+   "bateria dura pouco",
+   "bateria acaba rapido",
+   "bateria descarrega rapido"
+  ]
+ },
+ "notebook_nao_carrega": {
+  "sim": [
+   "nao carrega",
+   "nao esta carregando",
+   "nao carrega a bateria"
+  ]
+ },
+ "tela_rachada": {
+  "sim": [
+   "tela rachada",
+   "tela trincada",
+   "tela quebrada",
+   "tela manchada"
+  ]
+ },
+ "linhas_fixas_tela": {
+  "sim": [
+   "linha na tela",
+   "linhas na tela",
+   "faixa colorida"
+  ]
+ },
+ "sem_internet": {
+  "sim": [
+   "sem internet",
+   "nao conecta na internet",
+   "nao conecta no wifi",
+   "wifi nao funciona"
+  ]
+ },
+ "wifi_nao_lista_redes": {
+  "sim": [
+   "wifi nao aparece",
+   "nao aparece nenhuma rede",
+   "nao lista redes"
+  ]
+ },
+ "cursor_nao_move": {
+  "sim": [
+   "mouse nao move",
+   "cursor nao anda",
+   "touchpad nao funciona",
+   "mouse nao funciona"
+  ]
+ },
+ "sem_som": {
+  "sim": [
+   "sem som",
+   "nao tem som",
+   "som nao funciona",
+   "nao sai som"
+  ]
+ },
+ "som_estourado": {
+  "sim": [
+   "som estourado",
+   "som chiando",
+   "som com chiado"
+  ]
+ },
+ "data_hora_resetando": {
+  "sim": [
+   "data e hora erradas",
+   "hora resetando",
+   "data volta sozinha",
+   "hora volta sozinha"
+  ]
+ },
+ "aviso_cmos": {
+  "sim": [
+   "cmos",
+   "checksum"
+  ]
+ },
+ "disco_quase_cheio": {
+  "sim": [
+   "disco cheio",
+   "hd cheio",
+   "sem espaco",
+   "pouco espaco"
+  ]
+ },
+ "problema_apos_atualizacao": {
+  "sim": [
+   "depois da atualizacao",
+   "depois de atualizar",
+   "depois de instalar"
+  ]
+ },
+ "e_notebook": {
+  "sim": [
+   "meu notebook",
+   "o notebook",
+   "um notebook"
+  ]
+ }
+}

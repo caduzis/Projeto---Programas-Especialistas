@@ -1,0 +1,5757 @@
+{
+ "regras": [
+  {
+   "id": "R001",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "cheiro_queimado",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_fonte",
+     "valor": 10
+    }
+   ],
+   "descricao": "'cheiro de queimado' aponta para Fonte defeituosa (+10)"
+  },
+  {
+   "id": "R002",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "luz_placa_apagada",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_fonte",
+     "valor": 7
+    }
+   ],
+   "descricao": "'luz da placa apagada' aponta para Fonte defeituosa (+7)"
+  },
+  {
+   "id": "R003",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "pc_liga",
+     "op": "==",
+     "valor": "nao"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_fonte",
+     "valor": 6
+    }
+   ],
+   "descricao": "'PC não liga' aponta para Fonte defeituosa (+6)"
+  },
+  {
+   "id": "R004",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "ventoinhas_paradas",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_fonte",
+     "valor": 5
+    }
+   ],
+   "descricao": "'ventoinhas paradas' aponta para Fonte defeituosa (+5)"
+  },
+  {
+   "id": "R005",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "desliga_sozinho",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_fonte",
+     "valor": 2
+    }
+   ],
+   "descricao": "'desliga sozinho sob uso' aponta para Fonte defeituosa (+2)"
+  },
+  {
+   "id": "R006",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "usb_curto",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_fonte",
+     "valor": 2
+    }
+   ],
+   "descricao": "'porta USB esquenta ou desliga o PC' aponta para Fonte defeituosa (+2)"
+  },
+  {
+   "id": "R007",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "video_aparece",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_fonte",
+     "valor": -10
+    }
+   ],
+   "descricao": "'aparece imagem no monitor' afasta Fonte defeituosa (-10)"
+  },
+  {
+   "id": "R008",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "bipes_repetidos",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_ram",
+     "valor": 9
+    }
+   ],
+   "descricao": "'bipes repetidos' aponta para Memória RAM (+9)"
+  },
+  {
+   "id": "R009",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "video_aparece",
+     "op": "==",
+     "valor": "nao"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_ram",
+     "valor": 6
+    }
+   ],
+   "descricao": "'liga mas sem imagem' aponta para Memória RAM (+6)"
+  },
+  {
+   "id": "R010",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "tela_azul",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_ram",
+     "valor": 3
+    }
+   ],
+   "descricao": "'tela azul' aponta para Memória RAM (+3)"
+  },
+  {
+   "id": "R011",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "trava_totalmente",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_ram",
+     "valor": 3
+    }
+   ],
+   "descricao": "'computador congela por completo' aponta para Memória RAM (+3)"
+  },
+  {
+   "id": "R012",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "desliga_sozinho",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_ram",
+     "valor": 1
+    }
+   ],
+   "descricao": "'desliga sozinho sob uso' aponta para Memória RAM (+1)"
+  },
+  {
+   "id": "R013",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "pc_liga",
+     "op": "==",
+     "valor": "nao"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_ram",
+     "valor": -8
+    }
+   ],
+   "descricao": "'PC não liga' afasta Memória RAM (-8)"
+  },
+  {
+   "id": "R014",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "outro_monitor_funciona",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_ram",
+     "valor": -8
+    }
+   ],
+   "descricao": "'imagem aparece em outro monitor' afasta Memória RAM (-8)"
+  },
+  {
+   "id": "R015",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "desliga_sozinho",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_superaquecimento",
+     "valor": 8
+    }
+   ],
+   "descricao": "'desliga sozinho sob uso' aponta para Superaquecimento (+8)"
+  },
+  {
+   "id": "R016",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "ventoinha_barulhenta",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_superaquecimento",
+     "valor": 6
+    }
+   ],
+   "descricao": "'ventoinha muito barulhenta' aponta para Superaquecimento (+6)"
+  },
+  {
+   "id": "R017",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "chassi_quente",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_superaquecimento",
+     "valor": 5
+    }
+   ],
+   "descricao": "'chassi quente' aponta para Superaquecimento (+5)"
+  },
+  {
+   "id": "R018",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "trava_em_graficos",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_superaquecimento",
+     "valor": 3
+    }
+   ],
+   "descricao": "'trava ao usar gráficos ou jogos' aponta para Superaquecimento (+3)"
+  },
+  {
+   "id": "R019",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "trava_totalmente",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_superaquecimento",
+     "valor": 3
+    }
+   ],
+   "descricao": "'computador congela por completo' aponta para Superaquecimento (+3)"
+  },
+  {
+   "id": "R020",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "pc_lento",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_superaquecimento",
+     "valor": 2
+    }
+   ],
+   "descricao": "'computador lento' aponta para Superaquecimento (+2)"
+  },
+  {
+   "id": "R021",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "uso_alto_parado",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_superaquecimento",
+     "valor": 2
+    }
+   ],
+   "descricao": "'lentidão mesmo sem uso' aponta para Superaquecimento (+2)"
+  },
+  {
+   "id": "R022",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "funciona_normal",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_superaquecimento",
+     "valor": -10
+    }
+   ],
+   "descricao": "'computador funciona normalmente' afasta Superaquecimento (-10)"
+  },
+  {
+   "id": "R023",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "barulho_disco",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_disco_ssd",
+     "valor": 10
+    }
+   ],
+   "descricao": "'barulho estranho no disco' aponta para Disco/ SSD com defeito (+10)"
+  },
+  {
+   "id": "R024",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "disco_nao_detectado",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_disco_ssd",
+     "valor": 8
+    }
+   ],
+   "descricao": "'disco não reconhecido' aponta para Disco/ SSD com defeito (+8)"
+  },
+  {
+   "id": "R025",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "arquivos_corrompidos",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_disco_ssd",
+     "valor": 6
+    }
+   ],
+   "descricao": "'arquivos corrompidos ou sumindo' aponta para Disco/ SSD com defeito (+6)"
+  },
+  {
+   "id": "R026",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "pc_lento",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_disco_ssd",
+     "valor": 3
+    }
+   ],
+   "descricao": "'computador lento' aponta para Disco/ SSD com defeito (+3)"
+  },
+  {
+   "id": "R027",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "erro_boot",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_disco_ssd",
+     "valor": 3
+    }
+   ],
+   "descricao": "'erro ao iniciar o sistema' aponta para Disco/ SSD com defeito (+3)"
+  },
+  {
+   "id": "R028",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "tela_azul",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_disco_ssd",
+     "valor": 2
+    }
+   ],
+   "descricao": "'tela azul' aponta para Disco/ SSD com defeito (+2)"
+  },
+  {
+   "id": "R029",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "trava_totalmente",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_disco_ssd",
+     "valor": 2
+    }
+   ],
+   "descricao": "'computador congela por completo' aponta para Disco/ SSD com defeito (+2)"
+  },
+  {
+   "id": "R030",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "pc_liga",
+     "op": "==",
+     "valor": "nao"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_disco_ssd",
+     "valor": -8
+    }
+   ],
+   "descricao": "'PC não liga' afasta Disco/ SSD com defeito (-8)"
+  },
+  {
+   "id": "R031",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "erro_boot",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_sistema_operativo",
+     "valor": 7
+    }
+   ],
+   "descricao": "'erro ao iniciar o sistema' aponta para Sistema operativo corrompido (+7)"
+  },
+  {
+   "id": "R032",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "tela_azul",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_sistema_operativo",
+     "valor": 4
+    }
+   ],
+   "descricao": "'tela azul' aponta para Sistema operativo corrompido (+4)"
+  },
+  {
+   "id": "R033",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "problema_apos_atualizacao",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_sistema_operativo",
+     "valor": 4
+    }
+   ],
+   "descricao": "'problema após atualização ou instalação' aponta para Sistema operativo corrompido (+4)"
+  },
+  {
+   "id": "R034",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "pc_lento",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_sistema_operativo",
+     "valor": 2
+    }
+   ],
+   "descricao": "'computador lento' aponta para Sistema operativo corrompido (+2)"
+  },
+  {
+   "id": "R035",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "arquivos_corrompidos",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_sistema_operativo",
+     "valor": 2
+    }
+   ],
+   "descricao": "'arquivos corrompidos ou sumindo' aponta para Sistema operativo corrompido (+2)"
+  },
+  {
+   "id": "R036",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "perifericos_sem_funcionar",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_sistema_operativo",
+     "valor": 2
+    }
+   ],
+   "descricao": "'som, Wi-Fi ou Bluetooth pararam' aponta para Sistema operativo corrompido (+2)"
+  },
+  {
+   "id": "R037",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "pc_liga",
+     "op": "==",
+     "valor": "nao"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_sistema_operativo",
+     "valor": -8
+    }
+   ],
+   "descricao": "'PC não liga' afasta Sistema operativo corrompido (-8)"
+  },
+  {
+   "id": "R038",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "imagem_artefatos",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_gpu",
+     "valor": 9
+    }
+   ],
+   "descricao": "'listras ou distorções na imagem' aponta para Placa gráfica (GPU) danificada (+9)"
+  },
+  {
+   "id": "R039",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "trava_em_graficos",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_gpu",
+     "valor": 6
+    }
+   ],
+   "descricao": "'trava ao usar gráficos ou jogos' aponta para Placa gráfica (GPU) danificada (+6)"
+  },
+  {
+   "id": "R040",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "video_aparece",
+     "op": "==",
+     "valor": "nao"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_gpu",
+     "valor": 4
+    }
+   ],
+   "descricao": "'liga mas sem imagem' aponta para Placa gráfica (GPU) danificada (+4)"
+  },
+  {
+   "id": "R041",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "bipes_repetidos",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_gpu",
+     "valor": 4
+    }
+   ],
+   "descricao": "'bipes repetidos' aponta para Placa gráfica (GPU) danificada (+4)"
+  },
+  {
+   "id": "R042",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "tela_azul",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_gpu",
+     "valor": 2
+    }
+   ],
+   "descricao": "'tela azul' aponta para Placa gráfica (GPU) danificada (+2)"
+  },
+  {
+   "id": "R043",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "outro_monitor_funciona",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_gpu",
+     "valor": -6
+    }
+   ],
+   "descricao": "'imagem aparece em outro monitor' afasta Placa gráfica (GPU) danificada (-6)"
+  },
+  {
+   "id": "R044",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "pc_liga",
+     "op": "==",
+     "valor": "nao"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_gpu",
+     "valor": -8
+    }
+   ],
+   "descricao": "'PC não liga' afasta Placa gráfica (GPU) danificada (-8)"
+  },
+  {
+   "id": "R045",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "arquivos_bloqueados_resgate",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_malware",
+     "valor": 10
+    }
+   ],
+   "descricao": "'arquivos bloqueados com pedido de resgate' aponta para Infeção por malware / vírus (+10)"
+  },
+  {
+   "id": "R046",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "popups_anuncios",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_malware",
+     "valor": 8
+    }
+   ],
+   "descricao": "'anúncios e pop-ups sozinhos' aponta para Infeção por malware / vírus (+8)"
+  },
+  {
+   "id": "R047",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "antivirus_desativado",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_malware",
+     "valor": 7
+    }
+   ],
+   "descricao": "'antivírus desativado' aponta para Infeção por malware / vírus (+7)"
+  },
+  {
+   "id": "R048",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "programas_desconhecidos",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_malware",
+     "valor": 5
+    }
+   ],
+   "descricao": "'programas desconhecidos instalados' aponta para Infeção por malware / vírus (+5)"
+  },
+  {
+   "id": "R049",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "uso_alto_parado",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_malware",
+     "valor": 5
+    }
+   ],
+   "descricao": "'lentidão mesmo sem uso' aponta para Infeção por malware / vírus (+5)"
+  },
+  {
+   "id": "R050",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "pc_lento",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_malware",
+     "valor": 3
+    }
+   ],
+   "descricao": "'computador lento' aponta para Infeção por malware / vírus (+3)"
+  },
+  {
+   "id": "R051",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "arquivos_corrompidos",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_malware",
+     "valor": 3
+    }
+   ],
+   "descricao": "'arquivos corrompidos ou sumindo' aponta para Infeção por malware / vírus (+3)"
+  },
+  {
+   "id": "R052",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "problema_apos_atualizacao",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_malware",
+     "valor": 2
+    }
+   ],
+   "descricao": "'problema após atualização ou instalação' aponta para Infeção por malware / vírus (+2)"
+  },
+  {
+   "id": "R053",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "pc_liga",
+     "op": "==",
+     "valor": "nao"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_malware",
+     "valor": -8
+    }
+   ],
+   "descricao": "'PC não liga' afasta Infeção por malware / vírus (-8)"
+  },
+  {
+   "id": "R054",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "usb_curto",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_usb",
+     "valor": 10
+    }
+   ],
+   "descricao": "'porta USB esquenta ou desliga o PC' aponta para Porta USB danificada / em curto (+10)"
+  },
+  {
+   "id": "R055",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "usb_conector_danificado",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_usb",
+     "valor": 8
+    }
+   ],
+   "descricao": "'conector USB solto ou danificado' aponta para Porta USB danificada / em curto (+8)"
+  },
+  {
+   "id": "R056",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "usb_nao_reconhece",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_usb",
+     "valor": 7
+    }
+   ],
+   "descricao": "'dispositivo não reconhecido na porta USB' aponta para Porta USB danificada / em curto (+7)"
+  },
+  {
+   "id": "R057",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "usb_outra_porta_funciona",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_usb",
+     "valor": 4
+    }
+   ],
+   "descricao": "'funciona em outra porta USB' aponta para Porta USB danificada / em curto (+4)"
+  },
+  {
+   "id": "R058",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "mouse_falha_em_outro_pc",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_usb",
+     "valor": -3
+    }
+   ],
+   "descricao": "'falha também em outro computador' afasta Porta USB danificada / em curto (-3)"
+  },
+  {
+   "id": "R059",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "pc_liga",
+     "op": "==",
+     "valor": "nao"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_usb",
+     "valor": -8
+    }
+   ],
+   "descricao": "'PC não liga' afasta Porta USB danificada / em curto (-8)"
+  },
+  {
+   "id": "R060",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "pino_torto_ou_troca_recente",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_cpu",
+     "valor": 6
+    }
+   ],
+   "descricao": "'queda ou troca recente do processador' aponta para Processador (CPU) em falha (+6)"
+  },
+  {
+   "id": "R061",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "trava_totalmente",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_cpu",
+     "valor": 4
+    }
+   ],
+   "descricao": "'computador congela por completo' aponta para Processador (CPU) em falha (+4)"
+  },
+  {
+   "id": "R062",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "video_aparece",
+     "op": "==",
+     "valor": "nao"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_cpu",
+     "valor": 4
+    }
+   ],
+   "descricao": "'liga mas sem imagem' aponta para Processador (CPU) em falha (+4)"
+  },
+  {
+   "id": "R063",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "desliga_sozinho",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_cpu",
+     "valor": 3
+    }
+   ],
+   "descricao": "'desliga sozinho sob uso' aponta para Processador (CPU) em falha (+3)"
+  },
+  {
+   "id": "R064",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "bipes_repetidos",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_cpu",
+     "valor": 3
+    }
+   ],
+   "descricao": "'bipes repetidos' aponta para Processador (CPU) em falha (+3)"
+  },
+  {
+   "id": "R065",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "tela_azul",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_cpu",
+     "valor": 2
+    }
+   ],
+   "descricao": "'tela azul' aponta para Processador (CPU) em falha (+2)"
+  },
+  {
+   "id": "R066",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "chassi_quente",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_cpu",
+     "valor": 1
+    }
+   ],
+   "descricao": "'chassi quente' aponta para Processador (CPU) em falha (+1)"
+  },
+  {
+   "id": "R067",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "pc_liga",
+     "op": "==",
+     "valor": "nao"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_cpu",
+     "valor": -5
+    }
+   ],
+   "descricao": "'PC não liga' afasta Processador (CPU) em falha (-5)"
+  },
+  {
+   "id": "R068",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "outro_monitor_funciona",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_cpu",
+     "valor": -8
+    }
+   ],
+   "descricao": "'imagem aparece em outro monitor' afasta Processador (CPU) em falha (-8)"
+  },
+  {
+   "id": "R069",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "alerta_gerenciador_dispositivos",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_driver",
+     "valor": 9
+    }
+   ],
+   "descricao": "'alerta no Gerenciador de Dispositivos' aponta para Controlador (Driver) corrompido (+9)"
+  },
+  {
+   "id": "R070",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "audio_dispositivo_nao_encontrado",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_driver",
+     "valor": 8
+    }
+   ],
+   "descricao": "'dispositivo de áudio não encontrado' aponta para Controlador (Driver) corrompido (+8)"
+  },
+  {
+   "id": "R071",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "perifericos_sem_funcionar",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_driver",
+     "valor": 6
+    }
+   ],
+   "descricao": "'som, Wi-Fi ou Bluetooth pararam' aponta para Controlador (Driver) corrompido (+6)"
+  },
+  {
+   "id": "R072",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "resolucao_errada",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_driver",
+     "valor": 6
+    }
+   ],
+   "descricao": "'resolução ou cores erradas na tela' aponta para Controlador (Driver) corrompido (+6)"
+  },
+  {
+   "id": "R073",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "tela_azul",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_driver",
+     "valor": 5
+    }
+   ],
+   "descricao": "'tela azul' aponta para Controlador (Driver) corrompido (+5)"
+  },
+  {
+   "id": "R074",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "problema_apos_atualizacao",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_driver",
+     "valor": 4
+    }
+   ],
+   "descricao": "'problema após atualização ou instalação' aponta para Controlador (Driver) corrompido (+4)"
+  },
+  {
+   "id": "R075",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "wifi_nao_lista_redes",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_driver",
+     "valor": 4
+    }
+   ],
+   "descricao": "'Wi-Fi não lista redes' aponta para Controlador (Driver) corrompido (+4)"
+  },
+  {
+   "id": "R076",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "usb_nao_reconhece",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_driver",
+     "valor": 3
+    }
+   ],
+   "descricao": "'dispositivo não reconhecido na porta USB' aponta para Controlador (Driver) corrompido (+3)"
+  },
+  {
+   "id": "R077",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "imagem_artefatos",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_driver",
+     "valor": 3
+    }
+   ],
+   "descricao": "'listras ou distorções na imagem' aponta para Controlador (Driver) corrompido (+3)"
+  },
+  {
+   "id": "R078",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "trava_em_graficos",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_driver",
+     "valor": 3
+    }
+   ],
+   "descricao": "'trava ao usar gráficos ou jogos' aponta para Controlador (Driver) corrompido (+3)"
+  },
+  {
+   "id": "R079",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "cursor_nao_move",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_driver",
+     "valor": 3
+    }
+   ],
+   "descricao": "'cursor não se move' aponta para Controlador (Driver) corrompido (+3)"
+  },
+  {
+   "id": "R080",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "sem_som",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_driver",
+     "valor": 2
+    }
+   ],
+   "descricao": "'sem som' aponta para Controlador (Driver) corrompido (+2)"
+  },
+  {
+   "id": "R081",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "mouse_falha_em_outro_pc",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_driver",
+     "valor": -3
+    }
+   ],
+   "descricao": "'falha também em outro computador' afasta Controlador (Driver) corrompido (-3)"
+  },
+  {
+   "id": "R082",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "usb_outra_porta_funciona",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_driver",
+     "valor": -4
+    }
+   ],
+   "descricao": "'funciona em outra porta USB' afasta Controlador (Driver) corrompido (-4)"
+  },
+  {
+   "id": "R083",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "pc_liga",
+     "op": "==",
+     "valor": "nao"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_driver",
+     "valor": -8
+    }
+   ],
+   "descricao": "'PC não liga' afasta Controlador (Driver) corrompido (-8)"
+  },
+  {
+   "id": "R084",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "teclas_nao_respondem",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_teclado",
+     "valor": 8
+    }
+   ],
+   "descricao": "'teclas não respondem ou repetem' aponta para Teclado com defeito (+8)"
+  },
+  {
+   "id": "R085",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "teclado_liquido",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_teclado",
+     "valor": 7
+    }
+   ],
+   "descricao": "'líquido derramado no teclado' aponta para Teclado com defeito (+7)"
+  },
+  {
+   "id": "R086",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "teclado_externo_funciona",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_teclado",
+     "valor": 6
+    }
+   ],
+   "descricao": "'teclado externo funciona' aponta para Teclado com defeito (+6)"
+  },
+  {
+   "id": "R087",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "pc_liga",
+     "op": "==",
+     "valor": "nao"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_teclado",
+     "valor": -8
+    }
+   ],
+   "descricao": "'PC não liga' afasta Teclado com defeito (-8)"
+  },
+  {
+   "id": "R088",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "capacitores_inchados",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_placa_mae",
+     "valor": 10
+    }
+   ],
+   "descricao": "'capacitores inchados ou vazando na placa' aponta para Placa-mãe defeituosa (+10)"
+  },
+  {
+   "id": "R089",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "luz_placa_acesa_sem_ligar",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_placa_mae",
+     "valor": 7
+    }
+   ],
+   "descricao": "'luz da placa acesa mas não liga' aponta para Placa-mãe defeituosa (+7)"
+  },
+  {
+   "id": "R090",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "varios_componentes_falhando",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_placa_mae",
+     "valor": 7
+    }
+   ],
+   "descricao": "'vários componentes falhando ao mesmo tempo' aponta para Placa-mãe defeituosa (+7)"
+  },
+  {
+   "id": "R091",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "pc_liga",
+     "op": "==",
+     "valor": "nao"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_placa_mae",
+     "valor": 4
+    }
+   ],
+   "descricao": "'PC não liga' aponta para Placa-mãe defeituosa (+4)"
+  },
+  {
+   "id": "R092",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "cheiro_queimado",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_placa_mae",
+     "valor": 3
+    }
+   ],
+   "descricao": "'cheiro de queimado' aponta para Placa-mãe defeituosa (+3)"
+  },
+  {
+   "id": "R093",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "usb_curto",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_placa_mae",
+     "valor": 3
+    }
+   ],
+   "descricao": "'porta USB esquenta ou desliga o PC' aponta para Placa-mãe defeituosa (+3)"
+  },
+  {
+   "id": "R094",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "ventoinhas_paradas",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_placa_mae",
+     "valor": 2
+    }
+   ],
+   "descricao": "'ventoinhas paradas' aponta para Placa-mãe defeituosa (+2)"
+  },
+  {
+   "id": "R095",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "bipes_repetidos",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_placa_mae",
+     "valor": 2
+    }
+   ],
+   "descricao": "'bipes repetidos' aponta para Placa-mãe defeituosa (+2)"
+  },
+  {
+   "id": "R096",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "video_aparece",
+     "op": "==",
+     "valor": "nao"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_placa_mae",
+     "valor": 2
+    }
+   ],
+   "descricao": "'liga mas sem imagem' aponta para Placa-mãe defeituosa (+2)"
+  },
+  {
+   "id": "R097",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "desliga_sozinho",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_placa_mae",
+     "valor": 2
+    }
+   ],
+   "descricao": "'desliga sozinho sob uso' aponta para Placa-mãe defeituosa (+2)"
+  },
+  {
+   "id": "R098",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "trava_totalmente",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_placa_mae",
+     "valor": 2
+    }
+   ],
+   "descricao": "'computador congela por completo' aponta para Placa-mãe defeituosa (+2)"
+  },
+  {
+   "id": "R099",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "bateria_inchada",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_bateria_notebook",
+     "valor": 10
+    }
+   ],
+   "descricao": "'bateria inchada' aponta para Bateria do notebook com defeito (+10)"
+  },
+  {
+   "id": "R100",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "bateria_descarrega_rapido",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_bateria_notebook",
+     "valor": 8
+    }
+   ],
+   "descricao": "'bateria descarrega muito rápido' aponta para Bateria do notebook com defeito (+8)"
+  },
+  {
+   "id": "R101",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "desliga_ao_tirar_carregador",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_bateria_notebook",
+     "valor": 8
+    }
+   ],
+   "descricao": "'desliga ao tirar o carregador' aponta para Bateria do notebook com defeito (+8)"
+  },
+  {
+   "id": "R102",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "notebook_nao_carrega",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_bateria_notebook",
+     "valor": 5
+    }
+   ],
+   "descricao": "'notebook não carrega' aponta para Bateria do notebook com defeito (+5)"
+  },
+  {
+   "id": "R103",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "desliga_sozinho",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_bateria_notebook",
+     "valor": 2
+    }
+   ],
+   "descricao": "'desliga sozinho sob uso' aponta para Bateria do notebook com defeito (+2)"
+  },
+  {
+   "id": "R104",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "e_notebook",
+     "op": "==",
+     "valor": "nao"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_bateria_notebook",
+     "valor": -10
+    }
+   ],
+   "descricao": "'não é notebook' afasta Bateria do notebook com defeito (-10)"
+  },
+  {
+   "id": "R105",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "carga_intermitente",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_carregador",
+     "valor": 9
+    }
+   ],
+   "descricao": "'carrega só mexendo no cabo' aponta para Carregador / conector de carga com defeito (+9)"
+  },
+  {
+   "id": "R106",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "carregador_aquece_ou_cheiro",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_carregador",
+     "valor": 8
+    }
+   ],
+   "descricao": "'carregador esquenta ou cheira a queimado' aponta para Carregador / conector de carga com defeito (+8)"
+  },
+  {
+   "id": "R107",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "conector_carga_danificado",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_carregador",
+     "valor": 8
+    }
+   ],
+   "descricao": "'conector de carga solto ou danificado' aponta para Carregador / conector de carga com defeito (+8)"
+  },
+  {
+   "id": "R108",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "luz_carregador_apagada",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_carregador",
+     "valor": 6
+    }
+   ],
+   "descricao": "'luz do carregador apagada' aponta para Carregador / conector de carga com defeito (+6)"
+  },
+  {
+   "id": "R109",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "notebook_nao_carrega",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_carregador",
+     "valor": 5
+    }
+   ],
+   "descricao": "'notebook não carrega' aponta para Carregador / conector de carga com defeito (+5)"
+  },
+  {
+   "id": "R110",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "pc_liga",
+     "op": "==",
+     "valor": "nao"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_carregador",
+     "valor": 2
+    }
+   ],
+   "descricao": "'PC não liga' aponta para Carregador / conector de carga com defeito (+2)"
+  },
+  {
+   "id": "R111",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "e_notebook",
+     "op": "==",
+     "valor": "nao"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_carregador",
+     "valor": -10
+    }
+   ],
+   "descricao": "'não é notebook' afasta Carregador / conector de carga com defeito (-10)"
+  },
+  {
+   "id": "R112",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "tela_rachada",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_tela_notebook",
+     "valor": 10
+    }
+   ],
+   "descricao": "'tela rachada ou manchada' aponta para Tela (display) do notebook danificada (+10)"
+  },
+  {
+   "id": "R113",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "tela_muito_escura",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_tela_notebook",
+     "valor": 8
+    }
+   ],
+   "descricao": "'tela muito escura mesmo com brilho máximo' aponta para Tela (display) do notebook danificada (+8)"
+  },
+  {
+   "id": "R114",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "linhas_fixas_tela",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_tela_notebook",
+     "valor": 7
+    }
+   ],
+   "descricao": "'linhas fixas na tela' aponta para Tela (display) do notebook danificada (+7)"
+  },
+  {
+   "id": "R115",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "outro_monitor_funciona",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_tela_notebook",
+     "valor": 6
+    }
+   ],
+   "descricao": "'imagem aparece em outro monitor' aponta para Tela (display) do notebook danificada (+6)"
+  },
+  {
+   "id": "R116",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "imagem_artefatos",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_tela_notebook",
+     "valor": 3
+    }
+   ],
+   "descricao": "'listras ou distorções na imagem' aponta para Tela (display) do notebook danificada (+3)"
+  },
+  {
+   "id": "R117",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "video_aparece",
+     "op": "==",
+     "valor": "nao"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_tela_notebook",
+     "valor": 2
+    }
+   ],
+   "descricao": "'liga mas sem imagem' aponta para Tela (display) do notebook danificada (+2)"
+  },
+  {
+   "id": "R118",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "e_notebook",
+     "op": "==",
+     "valor": "nao"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_tela_notebook",
+     "valor": -10
+    }
+   ],
+   "descricao": "'não é notebook' afasta Tela (display) do notebook danificada (-10)"
+  },
+  {
+   "id": "R119",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "imagem_some_ao_mexer_cabo",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_cabo_monitor",
+     "valor": 9
+    }
+   ],
+   "descricao": "'imagem some ao mexer no cabo' aponta para Cabo de vídeo / monitor com defeito (+9)"
+  },
+  {
+   "id": "R120",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "cabo_video_danificado",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_cabo_monitor",
+     "valor": 8
+    }
+   ],
+   "descricao": "'cabo de vídeo dobrado ou danificado' aponta para Cabo de vídeo / monitor com defeito (+8)"
+  },
+  {
+   "id": "R121",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "outro_monitor_funciona",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_cabo_monitor",
+     "valor": 8
+    }
+   ],
+   "descricao": "'imagem aparece em outro monitor' aponta para Cabo de vídeo / monitor com defeito (+8)"
+  },
+  {
+   "id": "R122",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "monitor_sem_sinal",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_cabo_monitor",
+     "valor": 6
+    }
+   ],
+   "descricao": "'monitor indica 'sem sinal'' aponta para Cabo de vídeo / monitor com defeito (+6)"
+  },
+  {
+   "id": "R123",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "video_aparece",
+     "op": "==",
+     "valor": "nao"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_cabo_monitor",
+     "valor": 3
+    }
+   ],
+   "descricao": "'liga mas sem imagem' aponta para Cabo de vídeo / monitor com defeito (+3)"
+  },
+  {
+   "id": "R124",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "imagem_artefatos",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_cabo_monitor",
+     "valor": 3
+    }
+   ],
+   "descricao": "'listras ou distorções na imagem' aponta para Cabo de vídeo / monitor com defeito (+3)"
+  },
+  {
+   "id": "R125",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "e_notebook",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_cabo_monitor",
+     "valor": -6
+    }
+   ],
+   "descricao": "'é notebook' afasta Cabo de vídeo / monitor com defeito (-6)"
+  },
+  {
+   "id": "R126",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "wifi_nao_lista_redes",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_placa_rede",
+     "valor": 8
+    }
+   ],
+   "descricao": "'Wi-Fi não lista redes' aponta para Placa de rede / Wi-Fi com defeito (+8)"
+  },
+  {
+   "id": "R127",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "rede_cabo_sem_link",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_placa_rede",
+     "valor": 7
+    }
+   ],
+   "descricao": "'cabo de rede sem conexão' aponta para Placa de rede / Wi-Fi com defeito (+7)"
+  },
+  {
+   "id": "R128",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "outros_aparelhos_conectam",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_placa_rede",
+     "valor": 5
+    }
+   ],
+   "descricao": "'outros aparelhos conectam na mesma rede' aponta para Placa de rede / Wi-Fi com defeito (+5)"
+  },
+  {
+   "id": "R129",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "sem_internet",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_placa_rede",
+     "valor": 4
+    }
+   ],
+   "descricao": "'sem internet' aponta para Placa de rede / Wi-Fi com defeito (+4)"
+  },
+  {
+   "id": "R130",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "perifericos_sem_funcionar",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_placa_rede",
+     "valor": 3
+    }
+   ],
+   "descricao": "'som, Wi-Fi ou Bluetooth pararam' aponta para Placa de rede / Wi-Fi com defeito (+3)"
+  },
+  {
+   "id": "R131",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "pc_liga",
+     "op": "==",
+     "valor": "nao"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_placa_rede",
+     "valor": -8
+    }
+   ],
+   "descricao": "'PC não liga' afasta Placa de rede / Wi-Fi com defeito (-8)"
+  },
+  {
+   "id": "R132",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "cursor_nao_move",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_mouse_touchpad",
+     "valor": 8
+    }
+   ],
+   "descricao": "'cursor não se move' aponta para Mouse / touchpad com defeito (+8)"
+  },
+  {
+   "id": "R133",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "cliques_falham",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_mouse_touchpad",
+     "valor": 7
+    }
+   ],
+   "descricao": "'cliques falham' aponta para Mouse / touchpad com defeito (+7)"
+  },
+  {
+   "id": "R134",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "mouse_falha_em_outro_pc",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_mouse_touchpad",
+     "valor": 7
+    }
+   ],
+   "descricao": "'falha também em outro computador' aponta para Mouse / touchpad com defeito (+7)"
+  },
+  {
+   "id": "R135",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "pc_liga",
+     "op": "==",
+     "valor": "nao"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_mouse_touchpad",
+     "valor": -8
+    }
+   ],
+   "descricao": "'PC não liga' afasta Mouse / touchpad com defeito (-8)"
+  },
+  {
+   "id": "R136",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "fone_funciona_caixa_nao",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_placa_som",
+     "valor": 8
+    }
+   ],
+   "descricao": "'fone funciona mas a caixa não' aponta para Placa de som / alto-falantes com defeito (+8)"
+  },
+  {
+   "id": "R137",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "som_estourado",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_placa_som",
+     "valor": 7
+    }
+   ],
+   "descricao": "'som estourado ou chiando' aponta para Placa de som / alto-falantes com defeito (+7)"
+  },
+  {
+   "id": "R138",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "sem_som",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_placa_som",
+     "valor": 5
+    }
+   ],
+   "descricao": "'sem som' aponta para Placa de som / alto-falantes com defeito (+5)"
+  },
+  {
+   "id": "R139",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "audio_dispositivo_nao_encontrado",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_placa_som",
+     "valor": 4
+    }
+   ],
+   "descricao": "'dispositivo de áudio não encontrado' aponta para Placa de som / alto-falantes com defeito (+4)"
+  },
+  {
+   "id": "R140",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "perifericos_sem_funcionar",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_placa_som",
+     "valor": 3
+    }
+   ],
+   "descricao": "'som, Wi-Fi ou Bluetooth pararam' aponta para Placa de som / alto-falantes com defeito (+3)"
+  },
+  {
+   "id": "R141",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "pc_liga",
+     "op": "==",
+     "valor": "nao"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_placa_som",
+     "valor": -8
+    }
+   ],
+   "descricao": "'PC não liga' afasta Placa de som / alto-falantes com defeito (-8)"
+  },
+  {
+   "id": "R142",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "aviso_cmos",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_bateria_cmos",
+     "valor": 10
+    }
+   ],
+   "descricao": "'aviso de erro de CMOS/BIOS' aponta para Bateria da BIOS (CMOS) descarregada (+10)"
+  },
+  {
+   "id": "R143",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "data_hora_resetando",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_bateria_cmos",
+     "valor": 9
+    }
+   ],
+   "descricao": "'data e hora voltam sozinhas' aponta para Bateria da BIOS (CMOS) descarregada (+9)"
+  },
+  {
+   "id": "R144",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "pede_f1_ao_ligar",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_bateria_cmos",
+     "valor": 6
+    }
+   ],
+   "descricao": "'pede F1 ao ligar' aponta para Bateria da BIOS (CMOS) descarregada (+6)"
+  },
+  {
+   "id": "R145",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "pc_liga",
+     "op": "==",
+     "valor": "nao"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_bateria_cmos",
+     "valor": -8
+    }
+   ],
+   "descricao": "'PC não liga' afasta Bateria da BIOS (CMOS) descarregada (-8)"
+  },
+  {
+   "id": "R146",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "disco_quase_cheio",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_disco_cheio",
+     "valor": 8
+    }
+   ],
+   "descricao": "'disco quase cheio' aponta para Disco cheio / excesso de programas (+8)"
+  },
+  {
+   "id": "R147",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "aviso_pouco_espaco",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_disco_cheio",
+     "valor": 8
+    }
+   ],
+   "descricao": "'aviso de pouco espaço' aponta para Disco cheio / excesso de programas (+8)"
+  },
+  {
+   "id": "R148",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "muitos_programas_inicializacao",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_disco_cheio",
+     "valor": 6
+    }
+   ],
+   "descricao": "'muitos programas iniciando com o sistema' aponta para Disco cheio / excesso de programas (+6)"
+  },
+  {
+   "id": "R149",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "lento_so_ao_ligar",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_disco_cheio",
+     "valor": 5
+    }
+   ],
+   "descricao": "'lento só nos primeiros minutos' aponta para Disco cheio / excesso de programas (+5)"
+  },
+  {
+   "id": "R150",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "pc_lento",
+     "op": "==",
+     "valor": "sim"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_disco_cheio",
+     "valor": 4
+    }
+   ],
+   "descricao": "'computador lento' aponta para Disco cheio / excesso de programas (+4)"
+  },
+  {
+   "id": "R151",
+   "ramo": "problema",
+   "fase": 1,
+   "tipo": "evidencia",
+   "se": [
+    {
+     "fato": "pc_liga",
+     "op": "==",
+     "valor": "nao"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "somar",
+     "chave": "pontos.causa_disco_cheio",
+     "valor": -8
+    }
+   ],
+   "descricao": "'PC não liga' afasta Disco cheio / excesso de programas (-8)"
+  },
+  {
+   "id": "R152",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_fonte",
+     "op": ">=",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_fonte",
+     "valor": "confirmada"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_confirmadas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Fonte defeituosa: pontuação ≥ 10 → confirmada"
+  },
+  {
+   "id": "R153",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_fonte",
+     "op": ">=",
+     "valor": 5.0
+    },
+    {
+     "fato": "pontos.causa_fonte",
+     "op": "<",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_fonte",
+     "valor": "suspeita"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_suspeitas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Fonte defeituosa: pontuação entre 5 e 10 → suspeita"
+  },
+  {
+   "id": "R154",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_fonte",
+     "op": "<",
+     "valor": 5.0
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_fonte",
+     "valor": "fraca"
+    }
+   ],
+   "descricao": "Fonte defeituosa: pontuação < 5 → fraca"
+  },
+  {
+   "id": "R155",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_ram",
+     "op": ">=",
+     "valor": 12
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_ram",
+     "valor": "confirmada"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_confirmadas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Memória RAM: pontuação ≥ 12 → confirmada"
+  },
+  {
+   "id": "R156",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_ram",
+     "op": ">=",
+     "valor": 6.0
+    },
+    {
+     "fato": "pontos.causa_ram",
+     "op": "<",
+     "valor": 12
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_ram",
+     "valor": "suspeita"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_suspeitas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Memória RAM: pontuação entre 6 e 12 → suspeita"
+  },
+  {
+   "id": "R157",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_ram",
+     "op": "<",
+     "valor": 6.0
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_ram",
+     "valor": "fraca"
+    }
+   ],
+   "descricao": "Memória RAM: pontuação < 6 → fraca"
+  },
+  {
+   "id": "R158",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_superaquecimento",
+     "op": ">=",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_superaquecimento",
+     "valor": "confirmada"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_confirmadas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Superaquecimento: pontuação ≥ 10 → confirmada"
+  },
+  {
+   "id": "R159",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_superaquecimento",
+     "op": ">=",
+     "valor": 5.0
+    },
+    {
+     "fato": "pontos.causa_superaquecimento",
+     "op": "<",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_superaquecimento",
+     "valor": "suspeita"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_suspeitas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Superaquecimento: pontuação entre 5 e 10 → suspeita"
+  },
+  {
+   "id": "R160",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_superaquecimento",
+     "op": "<",
+     "valor": 5.0
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_superaquecimento",
+     "valor": "fraca"
+    }
+   ],
+   "descricao": "Superaquecimento: pontuação < 5 → fraca"
+  },
+  {
+   "id": "R161",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_disco_ssd",
+     "op": ">=",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_disco_ssd",
+     "valor": "confirmada"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_confirmadas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Disco/ SSD com defeito: pontuação ≥ 10 → confirmada"
+  },
+  {
+   "id": "R162",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_disco_ssd",
+     "op": ">=",
+     "valor": 5.0
+    },
+    {
+     "fato": "pontos.causa_disco_ssd",
+     "op": "<",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_disco_ssd",
+     "valor": "suspeita"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_suspeitas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Disco/ SSD com defeito: pontuação entre 5 e 10 → suspeita"
+  },
+  {
+   "id": "R163",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_disco_ssd",
+     "op": "<",
+     "valor": 5.0
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_disco_ssd",
+     "valor": "fraca"
+    }
+   ],
+   "descricao": "Disco/ SSD com defeito: pontuação < 5 → fraca"
+  },
+  {
+   "id": "R164",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_sistema_operativo",
+     "op": ">=",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_sistema_operativo",
+     "valor": "confirmada"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_confirmadas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Sistema operativo corrompido: pontuação ≥ 10 → confirmada"
+  },
+  {
+   "id": "R165",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_sistema_operativo",
+     "op": ">=",
+     "valor": 5.0
+    },
+    {
+     "fato": "pontos.causa_sistema_operativo",
+     "op": "<",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_sistema_operativo",
+     "valor": "suspeita"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_suspeitas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Sistema operativo corrompido: pontuação entre 5 e 10 → suspeita"
+  },
+  {
+   "id": "R166",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_sistema_operativo",
+     "op": "<",
+     "valor": 5.0
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_sistema_operativo",
+     "valor": "fraca"
+    }
+   ],
+   "descricao": "Sistema operativo corrompido: pontuação < 5 → fraca"
+  },
+  {
+   "id": "R167",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_gpu",
+     "op": ">=",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_gpu",
+     "valor": "confirmada"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_confirmadas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Placa gráfica (GPU) danificada: pontuação ≥ 10 → confirmada"
+  },
+  {
+   "id": "R168",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_gpu",
+     "op": ">=",
+     "valor": 5.0
+    },
+    {
+     "fato": "pontos.causa_gpu",
+     "op": "<",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_gpu",
+     "valor": "suspeita"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_suspeitas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Placa gráfica (GPU) danificada: pontuação entre 5 e 10 → suspeita"
+  },
+  {
+   "id": "R169",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_gpu",
+     "op": "<",
+     "valor": 5.0
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_gpu",
+     "valor": "fraca"
+    }
+   ],
+   "descricao": "Placa gráfica (GPU) danificada: pontuação < 5 → fraca"
+  },
+  {
+   "id": "R170",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_malware",
+     "op": ">=",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_malware",
+     "valor": "confirmada"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_confirmadas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Infeção por malware / vírus: pontuação ≥ 10 → confirmada"
+  },
+  {
+   "id": "R171",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_malware",
+     "op": ">=",
+     "valor": 5.0
+    },
+    {
+     "fato": "pontos.causa_malware",
+     "op": "<",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_malware",
+     "valor": "suspeita"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_suspeitas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Infeção por malware / vírus: pontuação entre 5 e 10 → suspeita"
+  },
+  {
+   "id": "R172",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_malware",
+     "op": "<",
+     "valor": 5.0
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_malware",
+     "valor": "fraca"
+    }
+   ],
+   "descricao": "Infeção por malware / vírus: pontuação < 5 → fraca"
+  },
+  {
+   "id": "R173",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_usb",
+     "op": ">=",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_usb",
+     "valor": "confirmada"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_confirmadas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Porta USB danificada / em curto: pontuação ≥ 10 → confirmada"
+  },
+  {
+   "id": "R174",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_usb",
+     "op": ">=",
+     "valor": 5.0
+    },
+    {
+     "fato": "pontos.causa_usb",
+     "op": "<",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_usb",
+     "valor": "suspeita"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_suspeitas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Porta USB danificada / em curto: pontuação entre 5 e 10 → suspeita"
+  },
+  {
+   "id": "R175",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_usb",
+     "op": "<",
+     "valor": 5.0
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_usb",
+     "valor": "fraca"
+    }
+   ],
+   "descricao": "Porta USB danificada / em curto: pontuação < 5 → fraca"
+  },
+  {
+   "id": "R176",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_cpu",
+     "op": ">=",
+     "valor": 12
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_cpu",
+     "valor": "confirmada"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_confirmadas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Processador (CPU) em falha: pontuação ≥ 12 → confirmada"
+  },
+  {
+   "id": "R177",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_cpu",
+     "op": ">=",
+     "valor": 6.0
+    },
+    {
+     "fato": "pontos.causa_cpu",
+     "op": "<",
+     "valor": 12
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_cpu",
+     "valor": "suspeita"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_suspeitas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Processador (CPU) em falha: pontuação entre 6 e 12 → suspeita"
+  },
+  {
+   "id": "R178",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_cpu",
+     "op": "<",
+     "valor": 6.0
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_cpu",
+     "valor": "fraca"
+    }
+   ],
+   "descricao": "Processador (CPU) em falha: pontuação < 6 → fraca"
+  },
+  {
+   "id": "R179",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_driver",
+     "op": ">=",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_driver",
+     "valor": "confirmada"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_confirmadas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Controlador (Driver) corrompido: pontuação ≥ 10 → confirmada"
+  },
+  {
+   "id": "R180",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_driver",
+     "op": ">=",
+     "valor": 5.0
+    },
+    {
+     "fato": "pontos.causa_driver",
+     "op": "<",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_driver",
+     "valor": "suspeita"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_suspeitas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Controlador (Driver) corrompido: pontuação entre 5 e 10 → suspeita"
+  },
+  {
+   "id": "R181",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_driver",
+     "op": "<",
+     "valor": 5.0
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_driver",
+     "valor": "fraca"
+    }
+   ],
+   "descricao": "Controlador (Driver) corrompido: pontuação < 5 → fraca"
+  },
+  {
+   "id": "R182",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_teclado",
+     "op": ">=",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_teclado",
+     "valor": "confirmada"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_confirmadas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Teclado com defeito: pontuação ≥ 10 → confirmada"
+  },
+  {
+   "id": "R183",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_teclado",
+     "op": ">=",
+     "valor": 5.0
+    },
+    {
+     "fato": "pontos.causa_teclado",
+     "op": "<",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_teclado",
+     "valor": "suspeita"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_suspeitas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Teclado com defeito: pontuação entre 5 e 10 → suspeita"
+  },
+  {
+   "id": "R184",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_teclado",
+     "op": "<",
+     "valor": 5.0
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_teclado",
+     "valor": "fraca"
+    }
+   ],
+   "descricao": "Teclado com defeito: pontuação < 5 → fraca"
+  },
+  {
+   "id": "R185",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_placa_mae",
+     "op": ">=",
+     "valor": 12
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_placa_mae",
+     "valor": "confirmada"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_confirmadas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Placa-mãe defeituosa: pontuação ≥ 12 → confirmada"
+  },
+  {
+   "id": "R186",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_placa_mae",
+     "op": ">=",
+     "valor": 6.0
+    },
+    {
+     "fato": "pontos.causa_placa_mae",
+     "op": "<",
+     "valor": 12
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_placa_mae",
+     "valor": "suspeita"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_suspeitas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Placa-mãe defeituosa: pontuação entre 6 e 12 → suspeita"
+  },
+  {
+   "id": "R187",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_placa_mae",
+     "op": "<",
+     "valor": 6.0
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_placa_mae",
+     "valor": "fraca"
+    }
+   ],
+   "descricao": "Placa-mãe defeituosa: pontuação < 6 → fraca"
+  },
+  {
+   "id": "R188",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_bateria_notebook",
+     "op": ">=",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_bateria_notebook",
+     "valor": "confirmada"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_confirmadas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Bateria do notebook com defeito: pontuação ≥ 10 → confirmada"
+  },
+  {
+   "id": "R189",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_bateria_notebook",
+     "op": ">=",
+     "valor": 5.0
+    },
+    {
+     "fato": "pontos.causa_bateria_notebook",
+     "op": "<",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_bateria_notebook",
+     "valor": "suspeita"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_suspeitas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Bateria do notebook com defeito: pontuação entre 5 e 10 → suspeita"
+  },
+  {
+   "id": "R190",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_bateria_notebook",
+     "op": "<",
+     "valor": 5.0
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_bateria_notebook",
+     "valor": "fraca"
+    }
+   ],
+   "descricao": "Bateria do notebook com defeito: pontuação < 5 → fraca"
+  },
+  {
+   "id": "R191",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_carregador",
+     "op": ">=",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_carregador",
+     "valor": "confirmada"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_confirmadas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Carregador / conector de carga com defeito: pontuação ≥ 10 → confirmada"
+  },
+  {
+   "id": "R192",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_carregador",
+     "op": ">=",
+     "valor": 5.0
+    },
+    {
+     "fato": "pontos.causa_carregador",
+     "op": "<",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_carregador",
+     "valor": "suspeita"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_suspeitas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Carregador / conector de carga com defeito: pontuação entre 5 e 10 → suspeita"
+  },
+  {
+   "id": "R193",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_carregador",
+     "op": "<",
+     "valor": 5.0
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_carregador",
+     "valor": "fraca"
+    }
+   ],
+   "descricao": "Carregador / conector de carga com defeito: pontuação < 5 → fraca"
+  },
+  {
+   "id": "R194",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_tela_notebook",
+     "op": ">=",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_tela_notebook",
+     "valor": "confirmada"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_confirmadas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Tela (display) do notebook danificada: pontuação ≥ 10 → confirmada"
+  },
+  {
+   "id": "R195",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_tela_notebook",
+     "op": ">=",
+     "valor": 5.0
+    },
+    {
+     "fato": "pontos.causa_tela_notebook",
+     "op": "<",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_tela_notebook",
+     "valor": "suspeita"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_suspeitas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Tela (display) do notebook danificada: pontuação entre 5 e 10 → suspeita"
+  },
+  {
+   "id": "R196",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_tela_notebook",
+     "op": "<",
+     "valor": 5.0
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_tela_notebook",
+     "valor": "fraca"
+    }
+   ],
+   "descricao": "Tela (display) do notebook danificada: pontuação < 5 → fraca"
+  },
+  {
+   "id": "R197",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_cabo_monitor",
+     "op": ">=",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_cabo_monitor",
+     "valor": "confirmada"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_confirmadas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Cabo de vídeo / monitor com defeito: pontuação ≥ 10 → confirmada"
+  },
+  {
+   "id": "R198",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_cabo_monitor",
+     "op": ">=",
+     "valor": 5.0
+    },
+    {
+     "fato": "pontos.causa_cabo_monitor",
+     "op": "<",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_cabo_monitor",
+     "valor": "suspeita"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_suspeitas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Cabo de vídeo / monitor com defeito: pontuação entre 5 e 10 → suspeita"
+  },
+  {
+   "id": "R199",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_cabo_monitor",
+     "op": "<",
+     "valor": 5.0
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_cabo_monitor",
+     "valor": "fraca"
+    }
+   ],
+   "descricao": "Cabo de vídeo / monitor com defeito: pontuação < 5 → fraca"
+  },
+  {
+   "id": "R200",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_placa_rede",
+     "op": ">=",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_placa_rede",
+     "valor": "confirmada"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_confirmadas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Placa de rede / Wi-Fi com defeito: pontuação ≥ 10 → confirmada"
+  },
+  {
+   "id": "R201",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_placa_rede",
+     "op": ">=",
+     "valor": 5.0
+    },
+    {
+     "fato": "pontos.causa_placa_rede",
+     "op": "<",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_placa_rede",
+     "valor": "suspeita"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_suspeitas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Placa de rede / Wi-Fi com defeito: pontuação entre 5 e 10 → suspeita"
+  },
+  {
+   "id": "R202",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_placa_rede",
+     "op": "<",
+     "valor": 5.0
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_placa_rede",
+     "valor": "fraca"
+    }
+   ],
+   "descricao": "Placa de rede / Wi-Fi com defeito: pontuação < 5 → fraca"
+  },
+  {
+   "id": "R203",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_mouse_touchpad",
+     "op": ">=",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_mouse_touchpad",
+     "valor": "confirmada"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_confirmadas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Mouse / touchpad com defeito: pontuação ≥ 10 → confirmada"
+  },
+  {
+   "id": "R204",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_mouse_touchpad",
+     "op": ">=",
+     "valor": 5.0
+    },
+    {
+     "fato": "pontos.causa_mouse_touchpad",
+     "op": "<",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_mouse_touchpad",
+     "valor": "suspeita"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_suspeitas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Mouse / touchpad com defeito: pontuação entre 5 e 10 → suspeita"
+  },
+  {
+   "id": "R205",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_mouse_touchpad",
+     "op": "<",
+     "valor": 5.0
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_mouse_touchpad",
+     "valor": "fraca"
+    }
+   ],
+   "descricao": "Mouse / touchpad com defeito: pontuação < 5 → fraca"
+  },
+  {
+   "id": "R206",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_placa_som",
+     "op": ">=",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_placa_som",
+     "valor": "confirmada"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_confirmadas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Placa de som / alto-falantes com defeito: pontuação ≥ 10 → confirmada"
+  },
+  {
+   "id": "R207",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_placa_som",
+     "op": ">=",
+     "valor": 5.0
+    },
+    {
+     "fato": "pontos.causa_placa_som",
+     "op": "<",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_placa_som",
+     "valor": "suspeita"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_suspeitas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Placa de som / alto-falantes com defeito: pontuação entre 5 e 10 → suspeita"
+  },
+  {
+   "id": "R208",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_placa_som",
+     "op": "<",
+     "valor": 5.0
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_placa_som",
+     "valor": "fraca"
+    }
+   ],
+   "descricao": "Placa de som / alto-falantes com defeito: pontuação < 5 → fraca"
+  },
+  {
+   "id": "R209",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_bateria_cmos",
+     "op": ">=",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_bateria_cmos",
+     "valor": "confirmada"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_confirmadas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Bateria da BIOS (CMOS) descarregada: pontuação ≥ 10 → confirmada"
+  },
+  {
+   "id": "R210",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_bateria_cmos",
+     "op": ">=",
+     "valor": 5.0
+    },
+    {
+     "fato": "pontos.causa_bateria_cmos",
+     "op": "<",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_bateria_cmos",
+     "valor": "suspeita"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_suspeitas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Bateria da BIOS (CMOS) descarregada: pontuação entre 5 e 10 → suspeita"
+  },
+  {
+   "id": "R211",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_bateria_cmos",
+     "op": "<",
+     "valor": 5.0
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_bateria_cmos",
+     "valor": "fraca"
+    }
+   ],
+   "descricao": "Bateria da BIOS (CMOS) descarregada: pontuação < 5 → fraca"
+  },
+  {
+   "id": "R212",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_disco_cheio",
+     "op": ">=",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_disco_cheio",
+     "valor": "confirmada"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_confirmadas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Disco cheio / excesso de programas: pontuação ≥ 10 → confirmada"
+  },
+  {
+   "id": "R213",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_disco_cheio",
+     "op": ">=",
+     "valor": 5.0
+    },
+    {
+     "fato": "pontos.causa_disco_cheio",
+     "op": "<",
+     "valor": 10
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_disco_cheio",
+     "valor": "suspeita"
+    },
+    {
+     "acao": "somar",
+     "chave": "n_suspeitas",
+     "valor": 1
+    }
+   ],
+   "descricao": "Disco cheio / excesso de programas: pontuação entre 5 e 10 → suspeita"
+  },
+  {
+   "id": "R214",
+   "ramo": "problema",
+   "fase": 2,
+   "tipo": "classificacao",
+   "se": [
+    {
+     "fato": "pontos.causa_disco_cheio",
+     "op": "<",
+     "valor": 5.0
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "causa_disco_cheio",
+     "valor": "fraca"
+    }
+   ],
+   "descricao": "Disco cheio / excesso de programas: pontuação < 5 → fraca"
+  },
+  {
+   "id": "R215",
+   "ramo": "problema",
+   "fase": 3,
+   "tipo": "indicacao",
+   "se": [
+    {
+     "fato": "causa_fonte",
+     "op": "==",
+     "valor": "confirmada"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "servico.causa_fonte",
+     "valor": "troca_peca"
+    },
+    {
+     "acao": "definir",
+     "chave": "produto.causa_fonte",
+     "valor": "fonte"
+    }
+   ],
+   "descricao": "Fonte defeituosa confirmada → serviço 'troca de peça' e produto 'Fonte de alimentação compatível'"
+  },
+  {
+   "id": "R216",
+   "ramo": "problema",
+   "fase": 3,
+   "tipo": "indicacao",
+   "se": [
+    {
+     "fato": "causa_ram",
+     "op": "==",
+     "valor": "confirmada"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "servico.causa_ram",
+     "valor": "teste_troca_peca"
+    },
+    {
+     "acao": "definir",
+     "chave": "produto.causa_ram",
+     "valor": "ram"
+    }
+   ],
+   "descricao": "Memória RAM confirmada → serviço 'teste e troca de peça' e produto 'Pente de memória RAM'"
+  },
+  {
+   "id": "R217",
+   "ramo": "problema",
+   "fase": 3,
+   "tipo": "indicacao",
+   "se": [
+    {
+     "fato": "causa_superaquecimento",
+     "op": "==",
+     "valor": "confirmada"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "servico.causa_superaquecimento",
+     "valor": "limpeza_pasta_termica"
+    },
+    {
+     "acao": "definir",
+     "chave": "produto.causa_superaquecimento",
+     "valor": "cooler_ou_pasta"
+    }
+   ],
+   "descricao": "Superaquecimento confirmada → serviço 'limpeza e pasta térmica' e produto 'Cooler ou pasta térmica'"
+  },
+  {
+   "id": "R218",
+   "ramo": "problema",
+   "fase": 3,
+   "tipo": "indicacao",
+   "se": [
+    {
+     "fato": "causa_disco_ssd",
+     "op": "==",
+     "valor": "confirmada"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "servico.causa_disco_ssd",
+     "valor": "backup_troca_disco"
+    },
+    {
+     "acao": "definir",
+     "chave": "produto.causa_disco_ssd",
+     "valor": "ssd"
+    }
+   ],
+   "descricao": "Disco/ SSD com defeito confirmada → serviço 'backup e troca do disco/SSD' e produto 'SSD novo'"
+  },
+  {
+   "id": "R219",
+   "ramo": "problema",
+   "fase": 3,
+   "tipo": "indicacao",
+   "se": [
+    {
+     "fato": "causa_sistema_operativo",
+     "op": "==",
+     "valor": "confirmada"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "servico.causa_sistema_operativo",
+     "valor": "reinstalacao_sistema"
+    },
+    {
+     "acao": "definir",
+     "chave": "produto.causa_sistema_operativo",
+     "valor": "licenca_so"
+    }
+   ],
+   "descricao": "Sistema operativo corrompido confirmada → serviço 'reinstalação ou restauração do sistema' e produto 'Licença do sistema operativo'"
+  },
+  {
+   "id": "R220",
+   "ramo": "problema",
+   "fase": 3,
+   "tipo": "indicacao",
+   "se": [
+    {
+     "fato": "causa_gpu",
+     "op": "==",
+     "valor": "confirmada"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "servico.causa_gpu",
+     "valor": "teste_troca_peca"
+    },
+    {
+     "acao": "definir",
+     "chave": "produto.causa_gpu",
+     "valor": "placa_video"
+    }
+   ],
+   "descricao": "Placa gráfica (GPU) danificada confirmada → serviço 'teste e troca de peça' e produto 'Placa de vídeo compatível'"
+  },
+  {
+   "id": "R221",
+   "ramo": "problema",
+   "fase": 3,
+   "tipo": "indicacao",
+   "se": [
+    {
+     "fato": "causa_malware",
+     "op": "==",
+     "valor": "confirmada"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "servico.causa_malware",
+     "valor": "remocao_malware"
+    },
+    {
+     "acao": "definir",
+     "chave": "produto.causa_malware",
+     "valor": "antivirus"
+    }
+   ],
+   "descricao": "Infeção por malware / vírus confirmada → serviço 'remoção de malware e limpeza do sistema' e produto 'Antivírus (licença anual)'"
+  },
+  {
+   "id": "R222",
+   "ramo": "problema",
+   "fase": 3,
+   "tipo": "indicacao",
+   "se": [
+    {
+     "fato": "causa_usb",
+     "op": "==",
+     "valor": "confirmada"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "servico.causa_usb",
+     "valor": "reparo_porta_usb"
+    },
+    {
+     "acao": "definir",
+     "chave": "produto.causa_usb",
+     "valor": "hub_usb"
+    }
+   ],
+   "descricao": "Porta USB danificada / em curto confirmada → serviço 'reparo ou troca da porta USB' e produto 'Hub USB ou placa de expansão USB'"
+  },
+  {
+   "id": "R223",
+   "ramo": "problema",
+   "fase": 3,
+   "tipo": "indicacao",
+   "se": [
+    {
+     "fato": "causa_cpu",
+     "op": "==",
+     "valor": "confirmada"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "servico.causa_cpu",
+     "valor": "teste_troca_peca"
+    },
+    {
+     "acao": "definir",
+     "chave": "produto.causa_cpu",
+     "valor": "processador"
+    }
+   ],
+   "descricao": "Processador (CPU) em falha confirmada → serviço 'teste e troca de peça' e produto 'Processador compatível'"
+  },
+  {
+   "id": "R224",
+   "ramo": "problema",
+   "fase": 3,
+   "tipo": "indicacao",
+   "se": [
+    {
+     "fato": "causa_driver",
+     "op": "==",
+     "valor": "confirmada"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "servico.causa_driver",
+     "valor": "atualizacao_driver"
+    },
+    {
+     "acao": "definir",
+     "chave": "produto.causa_driver",
+     "valor": "nenhum"
+    }
+   ],
+   "descricao": "Controlador (Driver) corrompido confirmada → serviço 'reinstalação ou atualização de drivers' e produto 'Sem produto (só serviço)'"
+  },
+  {
+   "id": "R225",
+   "ramo": "problema",
+   "fase": 3,
+   "tipo": "indicacao",
+   "se": [
+    {
+     "fato": "causa_teclado",
+     "op": "==",
+     "valor": "confirmada"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "servico.causa_teclado",
+     "valor": "troca_peca"
+    },
+    {
+     "acao": "definir",
+     "chave": "produto.causa_teclado",
+     "valor": "teclado"
+    }
+   ],
+   "descricao": "Teclado com defeito confirmada → serviço 'troca de peça' e produto 'Teclado compatível'"
+  },
+  {
+   "id": "R226",
+   "ramo": "problema",
+   "fase": 3,
+   "tipo": "indicacao",
+   "se": [
+    {
+     "fato": "causa_placa_mae",
+     "op": "==",
+     "valor": "confirmada"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "servico.causa_placa_mae",
+     "valor": "reparo_troca_placa_mae"
+    },
+    {
+     "acao": "definir",
+     "chave": "produto.causa_placa_mae",
+     "valor": "placa_mae"
+    }
+   ],
+   "descricao": "Placa-mãe defeituosa confirmada → serviço 'diagnóstico e reparo ou troca da placa-mãe' e produto 'Placa-mãe compatível'"
+  },
+  {
+   "id": "R227",
+   "ramo": "problema",
+   "fase": 3,
+   "tipo": "indicacao",
+   "se": [
+    {
+     "fato": "causa_bateria_notebook",
+     "op": "==",
+     "valor": "confirmada"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "servico.causa_bateria_notebook",
+     "valor": "troca_peca"
+    },
+    {
+     "acao": "definir",
+     "chave": "produto.causa_bateria_notebook",
+     "valor": "bateria_notebook"
+    }
+   ],
+   "descricao": "Bateria do notebook com defeito confirmada → serviço 'troca de peça' e produto 'Bateria de notebook compatível'"
+  },
+  {
+   "id": "R228",
+   "ramo": "problema",
+   "fase": 3,
+   "tipo": "indicacao",
+   "se": [
+    {
+     "fato": "causa_carregador",
+     "op": "==",
+     "valor": "confirmada"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "servico.causa_carregador",
+     "valor": "troca_peca"
+    },
+    {
+     "acao": "definir",
+     "chave": "produto.causa_carregador",
+     "valor": "carregador"
+    }
+   ],
+   "descricao": "Carregador / conector de carga com defeito confirmada → serviço 'troca de peça' e produto 'Carregador de notebook compatível'"
+  },
+  {
+   "id": "R229",
+   "ramo": "problema",
+   "fase": 3,
+   "tipo": "indicacao",
+   "se": [
+    {
+     "fato": "causa_tela_notebook",
+     "op": "==",
+     "valor": "confirmada"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "servico.causa_tela_notebook",
+     "valor": "troca_peca"
+    },
+    {
+     "acao": "definir",
+     "chave": "produto.causa_tela_notebook",
+     "valor": "tela_notebook"
+    }
+   ],
+   "descricao": "Tela (display) do notebook danificada confirmada → serviço 'troca de peça' e produto 'Tela (display) de notebook compatível'"
+  },
+  {
+   "id": "R230",
+   "ramo": "problema",
+   "fase": 3,
+   "tipo": "indicacao",
+   "se": [
+    {
+     "fato": "causa_cabo_monitor",
+     "op": "==",
+     "valor": "confirmada"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "servico.causa_cabo_monitor",
+     "valor": "teste_troca_peca"
+    },
+    {
+     "acao": "definir",
+     "chave": "produto.causa_cabo_monitor",
+     "valor": "cabo_video"
+    }
+   ],
+   "descricao": "Cabo de vídeo / monitor com defeito confirmada → serviço 'teste e troca de peça' e produto 'Cabo de vídeo (HDMI/DisplayPort)'"
+  },
+  {
+   "id": "R231",
+   "ramo": "problema",
+   "fase": 3,
+   "tipo": "indicacao",
+   "se": [
+    {
+     "fato": "causa_placa_rede",
+     "op": "==",
+     "valor": "confirmada"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "servico.causa_placa_rede",
+     "valor": "teste_troca_peca"
+    },
+    {
+     "acao": "definir",
+     "chave": "produto.causa_placa_rede",
+     "valor": "placa_rede"
+    }
+   ],
+   "descricao": "Placa de rede / Wi-Fi com defeito confirmada → serviço 'teste e troca de peça' e produto 'Adaptador Wi-Fi ou placa de rede'"
+  },
+  {
+   "id": "R232",
+   "ramo": "problema",
+   "fase": 3,
+   "tipo": "indicacao",
+   "se": [
+    {
+     "fato": "causa_mouse_touchpad",
+     "op": "==",
+     "valor": "confirmada"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "servico.causa_mouse_touchpad",
+     "valor": "troca_peca"
+    },
+    {
+     "acao": "definir",
+     "chave": "produto.causa_mouse_touchpad",
+     "valor": "mouse_touchpad"
+    }
+   ],
+   "descricao": "Mouse / touchpad com defeito confirmada → serviço 'troca de peça' e produto 'Mouse ou touchpad compatível'"
+  },
+  {
+   "id": "R233",
+   "ramo": "problema",
+   "fase": 3,
+   "tipo": "indicacao",
+   "se": [
+    {
+     "fato": "causa_placa_som",
+     "op": "==",
+     "valor": "confirmada"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "servico.causa_placa_som",
+     "valor": "teste_troca_peca"
+    },
+    {
+     "acao": "definir",
+     "chave": "produto.causa_placa_som",
+     "valor": "caixas_som"
+    }
+   ],
+   "descricao": "Placa de som / alto-falantes com defeito confirmada → serviço 'teste e troca de peça' e produto 'Caixas de som ou placa de som'"
+  },
+  {
+   "id": "R234",
+   "ramo": "problema",
+   "fase": 3,
+   "tipo": "indicacao",
+   "se": [
+    {
+     "fato": "causa_bateria_cmos",
+     "op": "==",
+     "valor": "confirmada"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "servico.causa_bateria_cmos",
+     "valor": "troca_peca"
+    },
+    {
+     "acao": "definir",
+     "chave": "produto.causa_bateria_cmos",
+     "valor": "bateria_cmos"
+    }
+   ],
+   "descricao": "Bateria da BIOS (CMOS) descarregada confirmada → serviço 'troca de peça' e produto 'Bateria CMOS (CR2032)'"
+  },
+  {
+   "id": "R235",
+   "ramo": "problema",
+   "fase": 3,
+   "tipo": "indicacao",
+   "se": [
+    {
+     "fato": "causa_disco_cheio",
+     "op": "==",
+     "valor": "confirmada"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "servico.causa_disco_cheio",
+     "valor": "limpeza_otimizacao_sistema"
+    },
+    {
+     "acao": "definir",
+     "chave": "produto.causa_disco_cheio",
+     "valor": "armazenamento_extra"
+    }
+   ],
+   "descricao": "Disco cheio / excesso de programas confirmada → serviço 'limpeza e otimização do sistema' e produto 'Armazenamento extra (HD externo ou SSD)'"
+  },
+  {
+   "id": "R236",
+   "ramo": "problema",
+   "fase": 4,
+   "tipo": "decisao",
+   "se": [
+    {
+     "fato": "n_confirmadas",
+     "op": ">=",
+     "valor": 1
+    }
+   ],
+   "entao": [
+    {
+     "acao": "decidir",
+     "valor": "confirmada"
+    }
+   ],
+   "descricao": "Há causa confirmada → tratar primeiro a de maior urgência (desempate: maior pontuação)"
+  },
+  {
+   "id": "R237",
+   "ramo": "problema",
+   "fase": 4,
+   "tipo": "decisao",
+   "se": [
+    {
+     "fato": "n_confirmadas",
+     "op": "==",
+     "valor": 0
+    },
+    {
+     "fato": "n_suspeitas",
+     "op": ">=",
+     "valor": 1
+    }
+   ],
+   "entao": [
+    {
+     "acao": "decidir",
+     "valor": "suspeita"
+    }
+   ],
+   "descricao": "Nenhuma causa confirmada, mas há suspeitas → encaminhar para teste em bancada das suspeitas"
+  },
+  {
+   "id": "R238",
+   "ramo": "problema",
+   "fase": 4,
+   "tipo": "decisao",
+   "se": [
+    {
+     "fato": "n_confirmadas",
+     "op": "==",
+     "valor": 0
+    },
+    {
+     "fato": "n_suspeitas",
+     "op": "==",
+     "valor": 0
+    }
+   ],
+   "entao": [
+    {
+     "acao": "decidir",
+     "valor": "inconclusivo"
+    }
+   ],
+   "descricao": "Nenhuma causa confirmada nem suspeita → encaminhar para avaliação de um técnico"
+  },
+  {
+   "id": "R239",
+   "ramo": "compra",
+   "fase": 1,
+   "tipo": "perfil",
+   "se": [
+    {
+     "fato": "uso_pretendido",
+     "op": "==",
+     "valor": "uso_basico"
+    },
+    {
+     "fato": "orcamento_maximo",
+     "op": ">=",
+     "valor": 0
+    },
+    {
+     "fato": "orcamento_maximo",
+     "op": "<",
+     "valor": 2000
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "perfil_maquina",
+     "valor": "orcamento_insuficiente"
+    }
+   ],
+   "descricao": "RC01: uso 'uso_basico' e orçamento ≥ R$ 0 e < R$ 2.000 → perfil 'orcamento_insuficiente'"
+  },
+  {
+   "id": "R240",
+   "ramo": "compra",
+   "fase": 1,
+   "tipo": "perfil",
+   "se": [
+    {
+     "fato": "uso_pretendido",
+     "op": "==",
+     "valor": "uso_basico"
+    },
+    {
+     "fato": "orcamento_maximo",
+     "op": ">=",
+     "valor": 2000
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "perfil_maquina",
+     "valor": "basico"
+    }
+   ],
+   "descricao": "RC02: uso 'uso_basico' e orçamento ≥ R$ 2.000 → perfil 'basico'"
+  },
+  {
+   "id": "R241",
+   "ramo": "compra",
+   "fase": 1,
+   "tipo": "perfil",
+   "se": [
+    {
+     "fato": "uso_pretendido",
+     "op": "==",
+     "valor": "estudo"
+    },
+    {
+     "fato": "orcamento_maximo",
+     "op": ">=",
+     "valor": 0
+    },
+    {
+     "fato": "orcamento_maximo",
+     "op": "<",
+     "valor": 2000
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "perfil_maquina",
+     "valor": "orcamento_insuficiente"
+    }
+   ],
+   "descricao": "RC03: uso 'estudo' e orçamento ≥ R$ 0 e < R$ 2.000 → perfil 'orcamento_insuficiente'"
+  },
+  {
+   "id": "R242",
+   "ramo": "compra",
+   "fase": 1,
+   "tipo": "perfil",
+   "se": [
+    {
+     "fato": "uso_pretendido",
+     "op": "==",
+     "valor": "estudo"
+    },
+    {
+     "fato": "orcamento_maximo",
+     "op": ">=",
+     "valor": 2000
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "perfil_maquina",
+     "valor": "estudo"
+    }
+   ],
+   "descricao": "RC04: uso 'estudo' e orçamento ≥ R$ 2.000 → perfil 'estudo'"
+  },
+  {
+   "id": "R243",
+   "ramo": "compra",
+   "fase": 1,
+   "tipo": "perfil",
+   "se": [
+    {
+     "fato": "uso_pretendido",
+     "op": "==",
+     "valor": "trabalho"
+    },
+    {
+     "fato": "orcamento_maximo",
+     "op": ">=",
+     "valor": 0
+    },
+    {
+     "fato": "orcamento_maximo",
+     "op": "<",
+     "valor": 2000
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "perfil_maquina",
+     "valor": "orcamento_insuficiente"
+    }
+   ],
+   "descricao": "RC05: uso 'trabalho' e orçamento ≥ R$ 0 e < R$ 2.000 → perfil 'orcamento_insuficiente'"
+  },
+  {
+   "id": "R244",
+   "ramo": "compra",
+   "fase": 1,
+   "tipo": "perfil",
+   "se": [
+    {
+     "fato": "uso_pretendido",
+     "op": "==",
+     "valor": "trabalho"
+    },
+    {
+     "fato": "orcamento_maximo",
+     "op": ">=",
+     "valor": 2000
+    },
+    {
+     "fato": "orcamento_maximo",
+     "op": "<",
+     "valor": 5500
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "perfil_maquina",
+     "valor": "trabalho"
+    }
+   ],
+   "descricao": "RC06: uso 'trabalho' e orçamento ≥ R$ 2.000 e < R$ 5.500 → perfil 'trabalho'"
+  },
+  {
+   "id": "R245",
+   "ramo": "compra",
+   "fase": 1,
+   "tipo": "perfil",
+   "se": [
+    {
+     "fato": "uso_pretendido",
+     "op": "==",
+     "valor": "trabalho"
+    },
+    {
+     "fato": "orcamento_maximo",
+     "op": ">=",
+     "valor": 5500
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "perfil_maquina",
+     "valor": "trabalho_pro"
+    }
+   ],
+   "descricao": "RC07: uso 'trabalho' e orçamento ≥ R$ 5.500 → perfil 'trabalho_pro'"
+  },
+  {
+   "id": "R246",
+   "ramo": "compra",
+   "fase": 1,
+   "tipo": "perfil",
+   "se": [
+    {
+     "fato": "uso_pretendido",
+     "op": "==",
+     "valor": "jogos"
+    },
+    {
+     "fato": "orcamento_maximo",
+     "op": ">=",
+     "valor": 0
+    },
+    {
+     "fato": "orcamento_maximo",
+     "op": "<",
+     "valor": 4200
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "perfil_maquina",
+     "valor": "orcamento_insuficiente"
+    }
+   ],
+   "descricao": "RC08: uso 'jogos' e orçamento ≥ R$ 0 e < R$ 4.200 → perfil 'orcamento_insuficiente'"
+  },
+  {
+   "id": "R247",
+   "ramo": "compra",
+   "fase": 1,
+   "tipo": "perfil",
+   "se": [
+    {
+     "fato": "uso_pretendido",
+     "op": "==",
+     "valor": "jogos"
+    },
+    {
+     "fato": "orcamento_maximo",
+     "op": ">=",
+     "valor": 4200
+    },
+    {
+     "fato": "orcamento_maximo",
+     "op": "<",
+     "valor": 8500
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "perfil_maquina",
+     "valor": "jogos_entrada"
+    }
+   ],
+   "descricao": "RC09: uso 'jogos' e orçamento ≥ R$ 4.200 e < R$ 8.500 → perfil 'jogos_entrada'"
+  },
+  {
+   "id": "R248",
+   "ramo": "compra",
+   "fase": 1,
+   "tipo": "perfil",
+   "se": [
+    {
+     "fato": "uso_pretendido",
+     "op": "==",
+     "valor": "jogos"
+    },
+    {
+     "fato": "orcamento_maximo",
+     "op": ">=",
+     "valor": 8500
+    }
+   ],
+   "entao": [
+    {
+     "acao": "definir",
+     "chave": "perfil_maquina",
+     "valor": "jogos_avancado"
+    }
+   ],
+   "descricao": "RC10: uso 'jogos' e orçamento ≥ R$ 8.500 → perfil 'jogos_avancado'"
+  },
+  {
+   "id": "R249",
+   "ramo": "compra",
+   "fase": 3,
+   "tipo": "recomendacao",
+   "se": [
+    {
+     "fato": "perfil_maquina",
+     "op": "!=",
+     "valor": "orcamento_insuficiente"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "recomendar_maquinas"
+    }
+   ],
+   "descricao": "Perfil definido → buscar no catálogo máquinas do perfil, dentro do orçamento e do tipo preferido"
+  },
+  {
+   "id": "R250",
+   "ramo": "compra",
+   "fase": 3,
+   "tipo": "recomendacao",
+   "se": [
+    {
+     "fato": "perfil_maquina",
+     "op": "==",
+     "valor": "orcamento_insuficiente"
+    }
+   ],
+   "entao": [
+    {
+     "acao": "orcamento_insuficiente"
+    }
+   ],
+   "descricao": "Orçamento abaixo do mínimo para o uso → avisar e mostrar a opção mais barata"
+  }
+ ]
+}
